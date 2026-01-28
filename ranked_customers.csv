@@ -1,0 +1,1438 @@
+"Customer ID","Customer Name",Region,total_sales,rank_sales,dense_rank_sales
+BW-1065,"Barry Weirich",Africa,6358.56,1,1
+PO-9195,"Phillina Ober",Africa,5845.08,2,2
+JF-5415,"Jennifer Ferguson",Africa,5485.74,3,3
+DP-3105,"Dave Poirier",Africa,5301.24,4,4
+JW-5220,"Jane Waco",Africa,4765.68,5,5
+MT-8070,"Michelle Tran",Africa,4285.188,6,6
+MG-8145,"Mike Gockenbach",Africa,3908.88,7,7
+MB-7305,"Maria Bertelson",Africa,3877.68,8,8
+HM-4980,"Henry MacAllister",Africa,3856.14,9,9
+SM-10005,"Sally Matthias",Africa,3834,10,10
+AH-30,"Aaron Hawkins",Africa,3817.26,11,11
+GR-4560,"Georgia Rosenberg",Africa,3799.08,12,12
+RH-9555,"Ritsa Hightower",Africa,3409.74,13,13
+LT-7110,"Liz Thompson",Africa,3372.7200000000003,14,14
+RW-9540,"Rick Wilson",Africa,2843.58,15,15
+RH-9495,"Rick Hansen",Africa,2832.96,16,16
+BP-1230,"Benjamin Patterson",Africa,2816.76,17,17
+PA-9060,"Pete Armstrong",Africa,2784.6,18,18
+GP-4740,"Guy Phonely",Africa,2691.84,19,19
+DG-3300,"Deirdre Greer",Africa,2582.16,20,20
+MV-8190,"Mike Vittorini",Africa,2550,21,21
+RB-9705,"Roger Barcio",Africa,2550,21,21
+AJ-960,"Astrea Jones",Africa,2544.6,23,22
+CV-2805,"Cynthia Voltz",Africa,2544.6,23,22
+SM-10320,"Sean Miller",Africa,2542.56,25,23
+HZ-4950,"Henia Zydlo",Africa,2478.6,26,24
+JE-6165,"Justin Ellison",Africa,2470.5,27,25
+PV-8985,"Paul Van Hugh",Africa,2453.04,28,26
+AB-255,"Alejandro Ballentine",Africa,2266.44,29,27
+AH-210,"Alan Hwang",Africa,2243.88,30,28
+CM-1830,"Cari MacIntyre",Africa,2182.68,31,29
+DB-3360,"Dennis Bolton",Africa,2134.44,32,30
+JD-6060,"Julia Dunbar",Africa,1937.6399999999999,33,31
+PO-8865,"Patrick O'Donnell",Africa,1908.72,34,32
+SC-10305,"Sean Christensen",Africa,1899.54,35,33
+NP-8685,"Nora Pelletier",Africa,1884.6,36,34
+BS-1800,"Bryan Spruell",Africa,1855.68,37,35
+CC-2475,"Cindy Chapman",Africa,1854.72,38,36
+JH-5910,"Jonathan Howell",Africa,1845.72,39,37
+SV-10785,"Stewart Visinsky",Africa,1767.6,40,38
+MH-7440,"Mark Haberlin",Africa,1752.6,41,39
+IM-5055,"Ionia McGrath",Africa,1660.8,42,40
+EB-3975,"Erica Bern",Africa,1658.64,43,41
+RP-9855,"Roy Phan",Africa,1553.76,44,42
+TT-11070,"Ted Trevino",Africa,1536.84,45,43
+DH-3675,"Duane Huffman",Africa,1519.92,46,44
+LD-6855,"Lela Donovan",Africa,1519.32,47,45
+TB-11520,"Tracy Blumstein",Africa,1464.12,48,46
+TS-11505,"Tony Sayre",Africa,1447.44,49,47
+NC-8340,"Nat Carroll",Africa,1429.44,50,48
+DO-3435,"Denny Ordway",Africa,1377.9,51,49
+CM-2115,"Chad McGuire",Africa,1274.7,52,50
+JR-5670,"Jim Radford",Africa,1274.7,52,50
+MG-7680,"Maureen Gastineau",Africa,1266.96,54,51
+AB-60,"Adam Bellavance",Africa,1237.56,55,52
+RH-9600,"Rob Haberlin",Africa,1181.88,56,53
+KM-6375,"Katherine Murray",Africa,1181.16,57,54
+JP-5520,"Jeremy Pistek",Africa,1150.038,58,55
+EG-3900,"Emily Grady",Africa,1111.56,59,56
+BO-1425,"Bobby Odegard",Africa,1094.22,60,57
+AR-825,"Anthony Rawles",Africa,1078.08,61,58
+JB-5400,"Jennifer Braxton",Africa,1057.8,62,59
+TT-11220,"Thomas Thornton",Africa,1054.74,63,60
+PO-8850,"Patrick O'Brill",Africa,1026.54,64,61
+DK-3375,"Dennis Kane",Africa,1018.32,65,62
+KH-6360,"Katherine Hughes",Africa,996.54,66,63
+LL-6840,"Lauren Leatherbury",Africa,985.2,67,64
+SC-10725,"Steven Cartwright",Africa,976.08,68,65
+CP-2085,"Cathy Prescott",Africa,889.02,69,66
+EM-4200,"Evan Minnotte",Africa,822.42,70,67
+GT-4755,"Guy Thornton",Africa,778.5,71,68
+EM-3960,"Eric Murdock",Africa,681.72,72,69
+LO-7170,"Lori Olson",Africa,652.68,73,70
+AS-630,"Ann Steele",Africa,651.708,74,71
+NS-8505,"Neola Schneider",Africa,648.576,75,72
+TR-11325,"Toby Ritter",Africa,642.72,76,73
+SC-10695,"Steve Chapman",Africa,637.35,77,74
+JM-5580,"Jill Matthias",Africa,636.21,78,75
+RO-9780,"Rose O'Brian",Africa,613.26,79,76
+HH-5010,"Hilary Holden",Africa,553.44,80,77
+SV-10815,"Stuart Van",Canada,3863.88,1,1
+DW-3480,"Dianna Wilson",Canada,2270.34,2,2
+RH-9600,"Rob Haberlin",Canada,1799.1,3,3
+SS-10410,"Shahid Shariari",Canada,1704.96,4,4
+BF-1080,"Bart Folk",Canada,1513.56,5,5
+SW-10275,"Scott Williamson",Canada,967.32,6,6
+TP-11415,"Tom Prescott",Canada,551.16,7,7
+LH-16750,"Larry Hughes",Caribbean,3863.904,1,1
+FM-14290,"Frank Merwin",Caribbean,3457.38,2,2
+JF-15295,"Jason Fortune-",Caribbean,2818.08,3,3
+JE-15745,"Joel Eaton",Caribbean,2419.2,4,4
+RE-19450,"Richard Eichhorn",Caribbean,2375.296,5,5
+EJ-14155,"Eva Jacobs",Caribbean,1993.08,6,6
+ML-17410,"Maris LaWare",Caribbean,1916.88,7,7
+MC-17635,"Matthew Clasen",Caribbean,1914.08,8,8
+DK-12835,"Damala Kotsonis",Caribbean,1852.032,9,9
+AA-10480,"Andrew Allen",Caribbean,1801.6,10,10
+LS-17200,"Luke Schmidt",Caribbean,1773.72,11,11
+RR-19525,"Rick Reed",Caribbean,1696.64,12,12
+JL-15235,"Janet Lee",Caribbean,1510.96,13,13
+TB-21250,"Tim Brockman",Caribbean,1483,14,14
+AF-10870,"Art Ferguson",Caribbean,1274.7,15,15
+MC-17605,"Matt Connell",Caribbean,1212.56,16,16
+SG-20470,"Sheri Gordon",Caribbean,1143.44,17,17
+SM-20320,"Sean Miller",Caribbean,1124.256,18,18
+JR-15670,"Jim Radford",Caribbean,1091.412,19,19
+TM-21490,"Tony Molinari",Caribbean,1053.6884,20,20
+NG-18355,"Nat Gilpin",Caribbean,1034.94,21,21
+DK-13150,"David Kendrick",Caribbean,966.4,22,22
+CP-12340,"Christine Phan",Caribbean,912.24,23,23
+DO-13645,"Doug O'Connell",Caribbean,882.75096,24,24
+NC-18625,"Noah Childs",Caribbean,858.64,25,25
+DB-13210,"Dean Braden",Caribbean,803.04,26,26
+KE-16420,"Katrina Edelman",Caribbean,775.56576,27,27
+DA-13450,"Dianna Arnett",Caribbean,755.80536,28,28
+BF-11275,"Beth Fritzler",Caribbean,753.888,29,29
+CM-11935,"Carlos Meador",Caribbean,722.36,30,30
+PC-18745,"Pamela Coakley",Caribbean,586.08,31,31
+KD-16615,"Ken Dana",Caribbean,522.48,32,32
+TC-20980,"Tamara Chand",Central,20811.683,1,1
+SC-20095,"Sanjit Chand",Central,11104.594000000001,2,2
+AB-10105,"Adrian Barton",Central,9892.74,3,3
+BM-11140,"Becky Martin",Central,8159.952,4,4
+DK-13150,"David Kendrick",Central,7717.1359999999995,5,5
+HG-14845,"Harry Greene",Central,7629.846,6,6
+HM-14860,"Harry Marie",Central,6813.33,7,7
+HW-14935,"Helen Wasserman",Central,6608.359,8,8
+AF-10870,"Art Ferguson",Central,6487.035,9,9
+DC-13285,"Debra Catini",Central,5794.671,10,10
+SS-20410,"Shahid Shariari",Central,5653.6335,11,11
+SB-20290,"Sean Braxton",Central,5579.9400000000005,12,12
+PO-18865,"Patrick O'Donnell",Central,5464.752,13,13
+AR-10540,"Andy Reiter",Central,5443.96,14,14
+ZC-21910,"Zuschuss Carroll",Central,5317.255999999999,15,15
+CP-12085,"Cathy Prescott",Central,5300.714,16,16
+BH-11710,"Brosina Hoffman",Central,5064.88,17,17
+DM-12955,"Dario Medina",Central,5063.401,18,18
+DB-13060,"Dave Brooks",Central,4922.967000000001,19,19
+MF-18250,"Monica Federle",Central,4908.894,20,20
+JH-15820,"John Huston",Central,4904.5905,21,21
+EH-14125,"Eugene Hildebrand",Central,4876.875,22,22
+DJ-13420,"Denny Joy",Central,4670.429,23,23
+KD-16615,"Ken Dana",Central,4618.215,24,24
+LH-17155,"Logan Haushalter",Central,4611.201,25,25
+LA-16780,"Laura Armstrong",Central,4565.34,26,26
+ON-18715,"Odella Nelson",Central,4544.1,27,27
+EM-14065,"Erin Mull",Central,4506.87,28,28
+JB-16000,"Joy Bell-",Central,4497.9,29,29
+MS-17980,"Michael Stewart",Central,4473,30,30
+SJ-20500,"Shirley Jackson",Central,4405.022,31,31
+CD-12790,"Cynthia Delaney",Central,4071.825,32,32
+TS-21370,"Todd Sumrall",Central,4052.544,33,33
+NF-18475,"Neil FranzÃ¶sisch",Central,3957.4139999999998,34,34
+AA-10315,"Alex Avila",Central,3930.072,35,35
+PS-18760,"Pamela Stobb",Central,3873.24,36,36
+KA-16525,"Kelly Andreada",Central,3841.1499999999996,37,37
+KM-16375,"Katherine Murray",Central,3820.2300000000005,38,38
+VM-21685,"Valerie Mitchum",Central,3760.107,39,39
+ST-20530,"Shui Tom",Central,3756.12,40,40
+NC-18415,"Nathan Cano",Central,3671.788,41,41
+CS-12460,"Chuck Sachs",Central,3633.38,42,42
+AG-10675,"Anna Gayman",Central,3603.9385600000005,43,43
+CD-11920,"Carlos Daly",Central,3468.5489999999995,44,44
+CB-12415,"Christy Brittain",Central,3465.12,45,45
+JK-16090,"Juliana Krohn",Central,3447.8559999999998,46,46
+TH-21235,"Tiffany House",Central,3421.71,47,47
+LR-17035,"Lisa Ryan",Central,3227.7,48,48
+HK-14890,"Heather Kirkland",Central,3220.4480000000003,49,49
+MZ-17335,"Maria Zettner",Central,3155.544,50,50
+TB-21055,"Ted Butterfield",Central,3150.819,51,51
+PM-18940,"Paul MacIntyre",Central,3098.556,52,52
+EB-14110,"Eugene Barchas",Central,3069.738,53,53
+BW-11110,"Bart Watters",Central,3059.982,54,54
+MY-18295,"Muhammed Yedwab",Central,3018.4,55,55
+AH-10210,"Alan Hwang",Central,2981.58,56,56
+TM-21010,"Tamara Manning",Central,2970.9,57,57
+BP-11185,"Ben Peterman",Central,2969.548,58,58
+JM-15250,"Janet Martin",Central,2958.984,59,59
+CM-12190,"Charlotte Melton",Central,2953.584,60,60
+BS-11365,"Bill Shonely",Central,2911.5449999999996,61,61
+SC-20725,"Steven Cartwright",Central,2910.32,62,62
+CM-11830,"Cari MacIntyre",Central,2910.1875,63,63
+MP-17470,"Mark Packer",Central,2901.66176,64,64
+NF-18385,"Natalie Fritzler",Central,2899.89,65,65
+SP-20860,"Sung Pak",Central,2891.7,66,66
+DM-13525,"Don Miller",Central,2875.77,67,67
+EB-13840,"Ellis Ballard",Central,2871.7799999999997,68,68
+XP-21865,"Xylona Preis",Central,2833.76,69,69
+RP-19390,"Resi PÃ¶lking",Central,2807.84,70,70
+HL-15040,"Hunter Lopez",Central,2797.248,71,71
+SH-20635,"Stefanie Holloman",Central,2794.2525,72,72
+EG-13900,"Emily Grady",Central,2756.943,73,73
+ML-17755,"Max Ludwig",Central,2752.8525,74,74
+SA-20830,"Sue Ann Reed",Central,2735.952,75,75
+AW-10840,"Anthony Witt",Central,2712.96,76,76
+AS-10285,"Alejandro Savely",Central,2678.94,77,77
+KD-16495,"Keith Dawkins",Central,2584.386,78,78
+JB-15925,"Joni Blumstein",Central,2570.76,79,79
+MS-17365,"Maribeth Schnelling",Central,2544.24,80,80
+AS-10090,"Adam Shillingsburg",Central,2509.36,81,81
+MT-17815,"Meg Tillman",Central,2500.6589999999997,82,82
+TG-21640,"Trudy Glocke",Central,2489.4,83,83
+SV-20785,"Stewart Visinsky",Central,2486.64,84,84
+PC-19000,"Pauline Chand",Central,2478.84,85,85
+JL-15130,"Jack Lebron",Central,2472.93,86,86
+BB-11545,"Brenda Bowman",Central,2455.677,87,87
+JE-15745,"Joel Eaton",Central,2453.43,88,88
+NZ-18565,"Nick Zandusky",Central,2432.16,89,89
+AZ-10750,"Annie Zypern",Central,2429.44,90,90
+FM-14215,"Filia McAdams",Central,2413.4092,91,91
+AM-10705,"Anne McFarland",Central,2380.5,92,92
+MO-17500,"Mary O'Rourke",Central,2371.737,93,93
+TH-21100,"Thea Hendricks",Central,2367.954,94,94
+CS-11860,"Cari Schnelling",Central,2345.61,95,95
+CM-12160,"Charles McCrossin",Central,2344,96,96
+DL-13495,"Dionis Lloyd",Central,2340.624,97,97
+DV-13465,"Dianna Vittorini",Central,2325.28,98,98
+BS-11590,"Brendan Sweed",Central,2322.732,99,99
+CC-12145,"Charles Crestani",Central,2305.26,100,100
+KC-16675,"Kimberly Carter",Central,2296.71,101,101
+CC-12610,"Corey Catlett",Central,2283.714,102,102
+TC-21295,"Toby Carlisle",Central,2228.6355,103,103
+DA-13450,"Dianna Arnett",Central,2180.244,104,104
+LF-17185,"Luke Foster",Central,2177.584,105,105
+JB-15400,"Jennifer Braxton",Central,2177.2364,106,106
+RS-19765,"Roland Schwarz",Central,2147.46,107,107
+PB-18805,"Patrick Bzostek",Central,2125,108,108
+DB-12970,"Darren Budd",Central,2123.028,109,109
+LC-17050,"Liz Carlisle",Central,2120.8,110,110
+MC-18100,"Mick Crebagga",Central,2115.656,111,111
+VD-21670,"Valerie Dominguez",Central,2106.496,112,112
+CA-12055,"Cathy Armstrong",Central,2092.5,113,113
+KB-16585,"Ken Black",Central,2088.24,114,114
+JC-16105,"Julie Creighton",Central,2076,115,115
+SC-20845,"Sung Chung",Central,2056.05,116,116
+JM-15655,"Jim Mitchum",Central,2049.84,117,117
+JR-15670,"Jim Radford",Central,2039.796,118,118
+LW-16990,"Lindsay Williams",Central,2036.8125,119,119
+CM-11815,"Candace McMahon",Central,2016.846,120,120
+BF-11215,"Benjamin Farhat",Central,2014.3632,121,121
+LP-17095,"Liz Preis",Central,2003.168,122,122
+HG-15025,"Hunter Glantz",Central,1999.96,123,123
+GM-14680,"Greg Matthias",Central,1983.135,124,124
+PF-19165,"Philip Fox",Central,1971.675,125,125
+HD-14785,"Harold Dahlen",Central,1964.25,126,126
+FA-14230,"Frank Atkinson",Central,1958.04,127,127
+JE-16165,"Justin Ellison",Central,1951.84,128,128
+FC-14245,"Frank Carlisle",Central,1927.59,129,129
+MM-18055,"Michelle Moray",Central,1908.18,130,130
+DK-12985,"Darren Koutras",Central,1903,131,131
+CR-12820,"Cyra Reiten",Central,1902.10816,132,132
+ML-18265,"Muhammed Lee",Central,1899.15,133,133
+SP-20920,"Susan Pistek",Central,1857.06,134,134
+SW-20755,"Steven Ward",Central,1850.445,135,135
+MM-17920,"Michael Moore",Central,1824.144,136,136
+JD-16015,"Joy Daniels",Central,1822.08,137,137
+TT-21220,"Thomas Thornton",Central,1815.24,138,138
+KC-16540,"Kelly Collister",Central,1810.3,139,139
+MG-17875,"Michael Grace",Central,1795.92,140,140
+AC-10450,"Amy Cox",Central,1793.98,141,141
+JF-15565,"Jill Fjeld",Central,1779.12,142,142
+TS-21505,"Tony Sayre",Central,1765.395,143,143
+TT-21460,"Tonja Turnell",Central,1718.4,144,144
+PO-18850,"Patrick O'Brill",Central,1713.096,145,145
+RB-19330,"Randy Bradley",Central,1696.248,146,146
+DL-13315,"Delfina Latchford",Central,1648.44,147,147
+LD-16855,"Lela Donovan",Central,1637.01,148,148
+JK-15325,"Jason Klamczynski",Central,1630.8,149,149
+CA-12310,"Christine Abelman",Central,1625.2425,150,150
+BS-11665,"Brian Stugart",Central,1622.565,151,151
+AB-10165,"Alan Barnes",Central,1622.3355,152,152
+AG-10900,"Arthur Gainer",Central,1622.1825,153,153
+BF-10975,"Barbara Fisher",Central,1622.1825,153,153
+LW-16825,"Laurel Workman",Central,1622.01,155,154
+BD-11770,"Bryan Davis",Central,1621.953,156,155
+SJ-20125,"Sanjit Jacobs",Central,1599.156,157,156
+TP-21130,"Theone Pippenger",Central,1586.69,158,157
+RD-19585,"Rob Dowd",Central,1583.82,159,158
+SK-19990,"Sally Knutson",Central,1547.1,160,159
+KN-16390,"Katherine Nockton",Central,1527.12,161,160
+RP-19270,"Rachel Payne",Central,1505.979,162,161
+BO-11425,"Bobby Odegard",Central,1503.684,163,162
+MP-18175,"Mike Pelletier",Central,1488.876,164,163
+PL-18925,"Paul Lucas",Central,1487.808,165,164
+BE-11410,"Bobby Elias",Central,1487.4,166,165
+MO-17800,"Meg O'Connel",Central,1479.36,167,166
+KM-16660,"Khloe Miller",Central,1469.25,168,167
+DS-13180,"David Smith",Central,1461.7,169,168
+RW-19540,"Rick Wilson",Central,1458.65,170,169
+KB-16405,"Katrina Bavinger",Central,1447.8135,171,170
+SL-20155,"Sara Luxemburg",Central,1439.92,172,171
+MH-17455,"Mark Hamilton",Central,1424.9,173,172
+AH-10195,"Alan Haines",Central,1411.55124,174,173
+CM-12235,"Chris McAfee",Central,1399.944,175,174
+ND-18460,"Neil Ducich",Central,1367.4,176,175
+CA-11965,"Carol Adams",Central,1361.043,177,176
+AG-10525,"Andy Gerbode",Central,1347.57,178,177
+CK-12595,"Clytie Kelty",Central,1327.347,179,178
+CM-12655,"Corinna Mitchell",Central,1320.0075,180,179
+EH-14185,"Evan Henry",Central,1305.882,181,180
+NC-18340,"Nat Carroll",Central,1304.74,182,181
+TB-21280,"Toby Braunhardt",Central,1287.45,183,182
+SW-20245,"Scot Wooten",Central,1285.44,184,183
+SF-20200,"Sarah Foster",Central,1274.7,185,184
+GM-14440,"Gary McGarr",Central,1273.125,186,185
+AW-10930,"Arthur Wiediger",Central,1272.6,187,186
+MG-18145,"Mike Gockenbach",Central,1272.6,187,186
+SC-20695,"Steve Chapman",Central,1269.6,189,187
+TS-21430,"Tom Stivers",Central,1257.456,190,188
+FG-14260,"Frank Gastineau",Central,1253.07,191,189
+BT-11485,"Brad Thomas",Central,1253.07,191,189
+KB-16315,"Karl Braun",Central,1245.861,193,190
+AF-10885,"Art Foster",Central,1244.187,194,191
+LS-17200,"Luke Schmidt",Central,1238.6115,195,192
+EM-14140,"Eugene Moren",Central,1227.57992,196,193
+GG-14650,"Greg Guthrie",Central,1224.714,197,194
+AH-10465,"Amy Hunt",Central,1198.2986,198,195
+TW-21025,"Tamara Willingham",Central,1181.547,199,196
+RD-19930,"Russell D'Ascenzo",Central,1175.12,200,197
+AR-10825,"Anthony Rawles",Central,1138.83,201,198
+NP-18670,"Nora Paige",Central,1136.43,202,199
+AR-10510,"Andrew Roberts",Central,1121.688,203,200
+KE-16420,"Katrina Edelman",Central,1121.67216,204,201
+MC-17590,"Matt Collister",Central,1119.36,205,202
+FW-14395,"Fred Wasserman",Central,1114.236,206,203
+RA-19945,"Ryan Akin",Central,1112.778,207,204
+AH-10030,"Aaron Hawkins",Central,1100.52,208,205
+EM-13825,"Elizabeth Moffitt",Central,1083.75,209,206
+DB-13660,"Duane Benoit",Central,1081.302,210,207
+JK-15625,"Jim Karlsson",Central,1075.44,211,208
+MB-17305,"Maria Bertelson",Central,1068.768,212,209
+MC-17845,"Michael Chen",Central,1068.714,213,210
+NB-18655,"Nona Balk",Central,1066.446,214,211
+MA-17995,"Michelle Arnett",Central,1029.6,215,212
+CJ-12010,"Caroline Jumper",Central,1023.332,216,213
+PO-19180,"Philisse Overcash",Central,1007.979,217,214
+NP-18685,"Nora Pelletier",Central,999.98,218,215
+GR-14560,"Georgia Rosenberg",Central,987.957,219,216
+Dl-13600,"Dorris liebe",Central,980.52,220,217
+IG-15085,"Ivan Gibson",Central,977.022,221,218
+BD-11725,"Bruce Degenhardt",Central,976.08,222,219
+TM-21490,"Tony Molinari",Central,965.0475,223,220
+SU-20665,"Stephanie Ulpright",Central,959.984,224,221
+AH-10585,"Angele Hood",Central,956.88,225,222
+SE-20110,"Sanjit Engle",Central,954.54,226,223
+SV-20815,"Stuart Van",Central,946.344,227,224
+JW-15955,"Joni Wasserman",Central,943.866,228,225
+MD-17860,"Michael Dominguez",Central,909.12,229,226
+JC-15340,"Jasper Cacioppo",Central,899.208,230,227
+FO-14305,"Frank Olsen",Central,895.05,231,228
+SG-20890,"Susan Gilcrest",Central,882.0324,232,229
+MC-17275,"Marc Crier",Central,837.864,233,230
+JJ-15445,"Jennifer Jackson",Central,830.7,234,231
+MM-17260,"Magdelene Morse",Central,829.22,235,232
+TB-21400,"Tom Boeckenhauer",Central,821.88,236,233
+CC-12100,"Chad Cunningham",Central,815.949,237,234
+CS-12130,"Chad Sievert",Central,799.272,238,235
+BK-11260,"Berenike Kampe",Central,785.34,239,236
+CK-12760,"Cyma Kinney",Central,765.459,240,237
+JL-15850,"John Lucas",Central,757.32,241,238
+LH-17020,"Lisa Hazard",Central,757.2,242,239
+GM-14500,"Gene McClure",Central,755.0868,243,240
+YC-21895,"Yoseph Carroll",Central,750.68,244,241
+MV-17485,"Mark Van Huff",Central,748.116,245,242
+MB-18085,"Mick Brown",Central,734.94,246,243
+MG-18205,"Mitch Gastineau",Central,726.78,247,244
+DL-12865,"Dan Lawera",Central,719.07,248,245
+BN-11515,"Bradley Nguyen",Central,709.56,249,246
+BW-11200,"Ben Wallace",Central,704.052,250,247
+HZ-14950,"Henia Zydlo",Central,667.7685,251,248
+MT-18070,"Michelle Tran",Central,656.856,252,249
+KM-16720,"Kunst Miller",Central,642.72,253,250
+LT-17110,"Liz Thompson",Central,636.3,254,251
+HF-14995,"Herbert Flentye",Central,632.145,255,252
+AB-10015,"Aaron Bergman",Central,632.043,256,253
+SM-20005,"Sally Matthias",Central,628.44,257,254
+BM-11650,"Brian Moss",Central,619.95,258,255
+RE-19405,"Ricardo Emerson",Central,610.6,259,256
+BW-11065,"Barry Weirich",Central,586.08,260,257
+BS-11380,"Bill Stewart",Central,578.238,261,258
+MN-17935,"Michael Nguyen",Central,575.968,262,259
+LC-16930,"Linda Cazamias",Central,570.9,263,260
+TH-21550,"Tracy Hopkins",Central,543.92,264,261
+RB-19360,"Raymond Buch",Central,529.74,265,262
+RO-19780,"Rose O'Brian",Central,520.464,266,263
+KL-16645,"Ken Lonsdale",Central,478.24,267,264
+JM-15865,"John Murray",Central,464.2785,268,265
+MK-17905,"Michael Kennedy",Central,442.372,269,266
+SJ-20215,"Sarah Jordon",Central,439.68,270,267
+MG-17650,"Matthew Grinstein",Central,428.274,271,268
+LC-16870,"Lena Cacioppo",Central,390.96,272,269
+MA-17560,"Matt Abelman",Central,346.29,273,270
+CA-12775,"Cynthia Arntzen","Central Asia",9298.98,1,1
+VG-21805,"Vivek Grady","Central Asia",8539.41,2,2
+BF-11005,"Barry Franz","Central Asia",8141.07,3,3
+CS-11845,"Cari Sayre","Central Asia",6259.7699999999995,4,4
+CS-12460,"Chuck Sachs","Central Asia",5737.08,5,5
+AF-10885,"Art Foster","Central Asia",5523.0599999999995,6,6
+BT-11530,"Bradley Talbott","Central Asia",5451.3,7,7
+BK-11260,"Berenike Kampe","Central Asia",5036.91,8,8
+AJ-10780,"Anthony Jacobs","Central Asia",4626.15,9,9
+CL-12700,"Craig Leslie","Central Asia",4498.83,10,10
+LT-16765,"Larry Tron","Central Asia",4298.85,11,11
+CP-12340,"Christine Phan","Central Asia",4001.04,12,12
+EM-14140,"Eugene Moren","Central Asia",3965.13,13,13
+DM-13345,"Denise Monton","Central Asia",3964.29,14,14
+GP-14740,"Guy Phonely","Central Asia",3662.0699999999997,15,15
+AS-10225,"Alan Schoenberger","Central Asia",3633.9,16,16
+MG-18205,"Mitch Gastineau","Central Asia",3592.02,17,17
+SN-20560,"Skye Norling","Central Asia",3499.155,18,18
+CR-12625,"Corey Roper","Central Asia",3434.2799999999997,19,19
+LB-16795,"Laurel Beltran","Central Asia",3407.94,20,20
+KB-16600,"Ken Brennan","Central Asia",3274.02,21,21
+JW-15220,"Jane Waco","Central Asia",3271.2,22,22
+CR-12820,"Cyra Reiten","Central Asia",3194.55,23,23
+DL-13330,"Denise Leinenbach","Central Asia",3187.2,24,24
+DK-12985,"Darren Koutras","Central Asia",3180.3,25,25
+DO-13435,"Denny Ordway","Central Asia",3094.56,26,26
+NC-18625,"Noah Childs","Central Asia",3078.72,27,27
+EM-13810,"Eleni McCrary","Central Asia",3076.5,28,28
+ZC-21910,"Zuschuss Carroll","Central Asia",3040.8,29,29
+SW-20275,"Scott Williamson","Central Asia",2897.4300000000003,30,30
+AS-10285,"Alejandro Savely","Central Asia",2881.86,31,31
+CM-11815,"Candace McMahon","Central Asia",2863.08,32,32
+JR-15700,"Jocasta Rupert","Central Asia",2799.63,33,33
+TT-21070,"Ted Trevino","Central Asia",2756.34,34,34
+AC-10450,"Amy Cox","Central Asia",2664,35,35
+SC-20230,"Scot Coram","Central Asia",2637,36,36
+JS-16030,"Joy Smith","Central Asia",2584.008,37,37
+MS-17980,"Michael Stewart","Central Asia",2582.16,38,38
+AP-10720,"Anne Pryor","Central Asia",2582.16,38,38
+NF-18385,"Natalie Fritzler","Central Asia",2575.92,40,39
+MG-18145,"Mike Gockenbach","Central Asia",2572.74,41,40
+TB-21190,"Thomas Brumley","Central Asia",2544.6,42,41
+JK-16090,"Juliana Krohn","Central Asia",2488.56,43,42
+KD-16345,"Katherine Ducich","Central Asia",2485.62,44,43
+CC-12370,"Christopher Conant","Central Asia",2379.7799999999997,45,44
+NZ-18565,"Nick Zandusky","Central Asia",2372.22,46,45
+RM-19375,"Raymond Messe","Central Asia",2301,47,46
+AF-10870,"Art Ferguson","Central Asia",2289.75,48,47
+EM-13960,"Eric Murdock","Central Asia",2249.16,49,48
+GZ-14470,"Gary Zandusky","Central Asia",2217.78,50,49
+CD-12280,"Christina DeMoss","Central Asia",2190.75,51,50
+DW-13195,"David Wiener","Central Asia",2186.7,52,51
+LR-17035,"Lisa Ryan","Central Asia",2173.5,53,52
+MG-17890,"Michael Granlund","Central Asia",2117.22,54,53
+TS-21370,"Todd Sumrall","Central Asia",2077.32,55,54
+GM-14455,"Gary Mitchum","Central Asia",2070.15,56,55
+RW-19690,"Robert Waldorf","Central Asia",1987.32,57,56
+DP-13165,"David Philippe","Central Asia",1917,58,57
+LR-16915,"Lena Radford","Central Asia",1908.45,59,58
+BP-11230,"Benjamin Patterson","Central Asia",1878.72,60,59
+MC-17845,"Michael Chen","Central Asia",1850.46,61,60
+AG-10900,"Arthur Gainer","Central Asia",1838.52,62,61
+RD-19900,"Ruben Dartt","Central Asia",1836.03,63,62
+JM-15865,"John Murray","Central Asia",1704.87,64,63
+PO-19180,"Philisse Overcash","Central Asia",1620.3,65,64
+BW-11110,"Bart Watters","Central Asia",1607.76,66,65
+SV-20815,"Stuart Van","Central Asia",1590.6,67,66
+HG-14965,"Henry Goldwyn","Central Asia",1582.11,68,67
+SG-20470,"Sheri Gordon","Central Asia",1526.52,69,68
+BM-11785,"Bryan Mills","Central Asia",1455.12,70,69
+DV-13045,"Darrin Van Huff","Central Asia",1429.26,71,70
+DR-12940,"Daniel Raglin","Central Asia",1395,72,71
+HH-15010,"Hilary Holden","Central Asia",1395,72,71
+TC-20980,"Tamara Chand","Central Asia",1391.76,74,72
+KH-16510,"Keith Herrera","Central Asia",1333.44,75,73
+RF-19840,"Roy FranzÃ¶sisch","Central Asia",1315.68,76,74
+CC-12685,"Craig Carroll","Central Asia",1302.96,77,75
+JM-15265,"Janet Molinari","Central Asia",1275,78,76
+CC-12475,"Cindy Chapman","Central Asia",1272.72,79,77
+SC-20800,"Stuart Calhoun","Central Asia",1236.33,80,78
+MH-18115,"Mick Hernandez","Central Asia",1094.22,81,79
+GT-14635,"Grant Thornton","Central Asia",1086.18,82,80
+AB-10105,"Adrian Barton","Central Asia",1066.68,83,81
+CY-12745,"Craig Yedwab","Central Asia",959.76,84,82
+SW-20245,"Scot Wooten","Central Asia",951.6,85,83
+JO-15280,"Jas O'Carroll","Central Asia",868.95,86,84
+DM-13525,"Don Miller","Central Asia",840.6,87,85
+AB-10600,"Ann Blume","Central Asia",840.15,88,86
+JE-15610,"Jim Epp","Central Asia",840.15,88,86
+KB-16240,"Karen Bern","Central Asia",803.52,90,87
+CA-12310,"Christine Abelman","Central Asia",798.75,91,88
+MR-17545,"Mathew Reese","Central Asia",763.92,92,89
+FG-14260,"Frank Gastineau","Central Asia",760.38,93,90
+LW-16825,"Laurel Workman","Central Asia",723.3,94,91
+AG-10765,"Anthony Garverick","Central Asia",535.8,95,92
+CS-12175,"Charles Sheldon","Central Asia",527.31,96,93
+MM-17920,"Michael Moore","Central Asia",482.76,97,94
+HL-15040,"Hunter Lopez",East,10499.97,1,1
+BS-11365,"Bill Shonely",East,9099.93,2,2
+CC-12370,"Christopher Conant",East,8399.976,3,3
+TB-21400,"Tom Boeckenhauer",East,6999.96,4,4
+DR-12940,"Daniel Raglin",East,5399.91,5,5
+TS-21370,"Todd Sumrall",East,5199.96,6,6
+SV-20365,"Seth Vernon",East,5142.537,7,7
+KD-16270,"Karen Daniels",East,4899.93,8,8
+JA-15970,"Joseph Airdo",East,4663.736,9,9
+KD-16495,"Keith Dawkins",East,4643.8,10,10
+JM-15865,"John Murray",East,4548.81,11,11
+CS-12505,"Cindy Stewart",East,4499.985,12,12
+TP-21415,"Tom Prescott",East,4416.174,13,13
+QJ-19255,"Quincy Jones",East,4404.9,14,14
+PK-19075,"Pete Kriz",East,4305.552,15,15
+CJ-12010,"Caroline Jumper",East,3999.95,16,16
+NM-18445,"Nathan Mautz",East,3991.98,17,17
+CM-12655,"Corinna Mitchell",East,3984.8500000000004,18,18
+NF-18385,"Natalie Fritzler",East,3825.354,19,19
+LW-17215,"Luke Weiss",East,3785.292,20,20
+SR-20740,"Steven Roelle",East,3404.5,21,21
+RH-19495,"Rick Hansen",East,3400.432,22,22
+TB-21520,"Tracy Blumstein",East,3083.43,23,23
+LC-16885,"Lena Creighton",East,3050.376,24,24
+BM-11650,"Brian Moss",East,3004.14,25,25
+YC-21895,"Yoseph Carroll",East,2934.33,26,26
+SM-20950,"Suzanne McNair",East,2887.052,27,27
+DM-13015,"Darrin Martin",East,2799.96,28,28
+AT-10735,"Annie Thurman",East,2625.12,29,29
+ED-13885,"Emily Ducich",East,2621.322,30,30
+JE-15715,"Joe Elijah",East,2563.056,31,31
+JD-16150,"Justin Deggeller",East,2504.74,32,32
+RH-19510,"Rick Huthwaite",East,2478.55,33,33
+TA-21385,"Tom Ashbrook",East,2399.6,34,34
+PM-19135,"Peter McVee",East,2249.91,35,35
+NP-18325,"Naresj Patel",East,2197.518,36,36
+NP-18670,"Nora Paige",East,2154.9,37,37
+RB-19795,"Ross Baird",East,2065.32,38,38
+DB-13060,"Dave Brooks",East,2037.23,39,39
+CA-11965,"Carol Adams",East,1999.96,40,40
+ND-18370,"Natalie DeCherney",East,1931.04,41,41
+RW-19690,"Robert Waldorf",East,1924.16,42,42
+JL-15835,"John Lee",East,1889.946,43,43
+DL-13495,"Dionis Lloyd",East,1801.632,44,44
+KT-16480,"Kean Thornton",East,1799.97,45,45
+GK-14620,"Grace Kelly",East,1793.98,46,46
+TB-21625,"Trudy Brown",East,1743.2359999999999,47,47
+DJ-13630,"Doug Jacobs",East,1704.56,48,48
+KM-16375,"Katherine Murray",East,1687.8,49,49
+TC-21295,"Toby Carlisle",East,1628.82,50,50
+SG-20605,"Speros Goranitis",East,1619.91,51,51
+AM-10705,"Anne McFarland",East,1604.9,52,52
+MP-17470,"Mark Packer",East,1525.4879999999998,53,53
+FH-14365,"Fred Hopkins",East,1448.82,54,54
+CB-12415,"Christy Brittain",East,1439.976,55,55
+AJ-10780,"Anthony Jacobs",East,1421.664,56,56
+OT-18730,"Olvera Toch",East,1369.764,57,57
+EN-13780,"Edward Nazzal",East,1349.85,58,58
+VM-21685,"Valerie Mitchum",East,1294.75,59,59
+AC-10615,"Ann Chong",East,1282.41,60,60
+CD-11920,"Carlos Daly",East,1259.97,61,61
+CA-12775,"Cynthia Arntzen",East,1228.465,62,62
+JG-15160,"James Galang",East,1214.85,63,63
+BF-11170,"Ben Ferrer",East,1199.98,64,64
+MH-18115,"Mick Hernandez",East,1169.694,65,65
+PK-18910,"Paul Knutson",East,1141.47,66,66
+BP-11185,"Ben Peterman",East,1119.888,67,67
+DH-13075,"Dave Hallsten",East,1087.936,68,68
+RB-19705,"Roger Barcio",East,1079.85,69,69
+LC-17140,"Logan Currie",East,1071,70,70
+LS-16975,"Lindsay Shagiari",East,1049.2,71,71
+SG-20470,"Sheri Gordon",East,1044.63,72,72
+MK-17905,"Michael Kennedy",East,1043.92,73,73
+BF-11020,"Barry FranzÃ¶sisch",East,1035.8,74,74
+CL-12565,"Clay Ludtke",East,1006.056,75,75
+KM-16720,"Kunst Miller",East,979.95,76,76
+MN-17935,"Michael Nguyen",East,979.95,76,76
+GZ-14470,"Gary Zandusky",East,901.95,78,77
+JK-16120,"Julie Kriz",East,900.08,79,78
+DR-12880,"Dan Reichenbach",East,899.91,80,79
+CK-12325,"Christine Kargatis",East,899.43,81,80
+EH-13765,"Edward Hooks",East,895.92,82,81
+BG-11695,"Brooke Gillingham",East,839.988,83,82
+ML-17410,"Maris LaWare",East,832.93,84,83
+MA-17560,"Matt Abelman",East,799.984,85,84
+DM-12955,"Dario Medina",East,795.408,86,85
+PO-18850,"Patrick O'Brill",East,786.744,87,86
+VB-21745,"Victoria Brennan",East,756.8,88,87
+SJ-20500,"Shirley Jackson",East,751.92,89,88
+RL-19615,"Rob Lucas",East,683.988,90,89
+ML-17755,"Max Ludwig",East,663.936,91,90
+AH-10075,"Adam Hart",East,637.896,92,91
+SK-19990,"Sally Knutson",East,629.958,93,92
+FO-14305,"Frank Olsen",East,617.976,94,93
+CC-12220,"Chris Cortes",East,589.41,95,94
+AS-10090,"Adam Shillingsburg",East,538.194,96,95
+CA-12265,"Christina Anderson",East,391.98,97,96
+MD-7860,"Michael Dominguez",EMEA,5859.54,1,1
+LC-7050,"Liz Carlisle",EMEA,5211.12,2,2
+MM-7260,"Magdelene Morse",EMEA,4885.5599999999995,3,3
+LM-7065,"Liz MacKendrick",EMEA,4148.76,4,4
+CR-2625,"Corey Roper",EMEA,3498.72,5,5
+SH-9975,"Sally Hughsby",EMEA,3449.88,6,6
+BD-1635,"Brian Derr",EMEA,3425.4,7,7
+KN-6705,"Kristina Nunn",EMEA,3369.24,8,8
+GZ-4545,"George Zrebassa",EMEA,3312.24,9,9
+AB-600,"Ann Blume",EMEA,3280.5,10,10
+TS-11430,"Tom Stivers",EMEA,3234.24,11,11
+DJ-3510,"Don Jones",EMEA,3146.4,12,12
+RD-9930,"Russell D'Ascenzo",EMEA,3029.28,13,13
+BS-1665,"Brian Stugart",EMEA,2962.68,14,14
+CC-2370,"Christopher Conant",EMEA,2899.32,15,15
+MZ-7335,"Maria Zettner",EMEA,2757.78,16,16
+MC-7275,"Marc Crier",EMEA,2605.56,17,17
+RE-9450,"Richard Eichhorn",EMEA,2571.12,18,18
+RB-9465,"Rick Bensley",EMEA,2570.76,19,19
+MS-7830,"Melanie Seite",EMEA,2563.92,20,20
+SC-10680,"Steve Carroll",EMEA,2554.572,21,21
+JL-5130,"Jack Lebron",EMEA,2544.84,22,22
+AS-285,"Alejandro Savely",EMEA,2485.8,23,23
+EH-4125,"Eugene Hildebrand",EMEA,2406.5640000000003,24,24
+JC-6105,"Julie Creighton",EMEA,2171.16,25,25
+TC-11145,"Theresa Coyne",EMEA,2112.7200000000003,26,26
+TG-11640,"Trudy Glocke",EMEA,2108.64,27,27
+JL-5835,"John Lee",EMEA,2058,28,28
+AG-525,"Andy Gerbode",EMEA,2021.88,29,29
+AB-150,"Aimee Bixby",EMEA,1913.52,30,30
+SG-10470,"Sheri Gordon",EMEA,1900.44,31,31
+DW-3480,"Dianna Wilson",EMEA,1858.68,32,32
+JK-5730,"Joe Kamberova",EMEA,1782.48,33,33
+TT-11265,"Tim Taslimi",EMEA,1743.96,34,34
+CP-2085,"Cathy Prescott",EMEA,1718.1,35,35
+JL-5505,"Jeremy Lonsdale",EMEA,1699.56,36,36
+KW-6570,"Kelly Williams",EMEA,1652.4,37,37
+KM-6720,"Kunst Miller",EMEA,1647,38,38
+SC-10230,"Scot Coram",EMEA,1619.1,39,39
+SV-10815,"Stuart Van",EMEA,1570.176,40,40
+SG-10605,"Speros Goranitis",EMEA,1554.48,41,41
+EH-4185,"Evan Henry",EMEA,1467.36,42,42
+DB-3660,"Duane Benoit",EMEA,1391.52,43,43
+MW-8220,"Mitch Webber",EMEA,1302.78,44,44
+BM-1650,"Brian Moss",EMEA,1291.08,45,45
+SF-10965,"Sylvia Foulston",EMEA,1287.96,46,46
+MM-8280,"Muhammed MacIntyre",EMEA,1279.32,47,47
+PV-8985,"Paul Van Hugh",EMEA,1224.9,48,48
+CH-2070,"Cathy Hwang",EMEA,1198.56,49,49
+CB-2025,"Cassandra Brandow",EMEA,1188.36,50,50
+RB-9435,"Richard Bierner",EMEA,1172.664,51,51
+CV-2805,"Cynthia Voltz",EMEA,1142.64,52,52
+MZ-7515,"Mary Zewe",EMEA,1141.8,53,53
+TH-11235,"Tiffany House",EMEA,1071.84,54,54
+AH-30,"Aaron Hawkins",EMEA,1025.52,55,55
+BN-1470,"Brad Norvell",EMEA,968.4,56,56
+JF-5295,"Jason Fortune-",EMEA,960,57,57
+SF-10200,"Sarah Foster",EMEA,934.248,58,58
+DL-3330,"Denise Leinenbach",EMEA,929.34,59,59
+AG-675,"Anna Gayman",EMEA,922.95,60,60
+SF-10065,"Sandra Flanagan",EMEA,870.24,61,61
+CC-2550,"Clay Cheatham",EMEA,855.15,62,62
+DB-3060,"Dave Brooks",EMEA,842.76,63,63
+NG-8430,"Nathan Gelder",EMEA,824.22,64,64
+PC-8745,"Pamela Coakley",EMEA,782.28,65,65
+KH-6630,"Ken Heidel",EMEA,756.6,66,66
+MG-7680,"Maureen Gastineau",EMEA,731.34,67,67
+NC-8415,"Nathan Cano",EMEA,680.28,68,68
+PM-9135,"Peter McVee",EMEA,642.69,69,69
+CC-2670,"Craig Carreira",EMEA,624.42,70,70
+MC-7575,"Matt Collins",EMEA,621,71,71
+TB-11625,"Trudy Brown",EMEA,590.904,72,72
+KB-6315,"Karl Braun",EMEA,581.4,73,73
+TT-11460,"Tonja Turnell",EMEA,553.92,74,74
+LC-6930,"Linda Cazamias",EMEA,521.184,75,75
+BD-1725,"Bruce Degenhardt",EMEA,509.16,76,76
+AG-270,"Alejandro Grove",EMEA,457.14,77,77
+FH-14365,"Fred Hopkins",North,8999.06,1,1
+LB-16795,"Laurel Beltran",North,6703.139999999999,2,2
+GT-14710,"Greg Tran",North,5785.02,3,3
+JG-15160,"James Galang",North,5451.3,4,4
+BP-11155,"Becky Pak",North,5276.988,5,5
+CA-12265,"Christina Anderson",North,5207.52,6,6
+AB-10150,"Aimee Bixby",North,5118.876,7,7
+AM-10360,"Alice McCarthy",North,4453.05,8,8
+BN-11470,"Brad Norvell",North,4282.9,9,9
+PO-18865,"Patrick O'Donnell",North,4141.02,10,10
+NF-18385,"Natalie Fritzler",North,4089.0880000000006,11,11
+EB-13840,"Ellis Ballard",North,3979.29,12,12
+BE-11335,"Bill Eplett",North,3782,13,13
+DV-13045,"Darrin Van Huff",North,3693.6989999999996,14,14
+AG-10900,"Arthur Gainer",North,3242.88,15,15
+KN-16390,"Katherine Nockton",North,3119.34,16,16
+SJ-20215,"Sarah Jordon",North,3045.84,17,17
+BO-11425,"Bobby Odegard",North,3045.84,17,17
+MC-17635,"Matthew Clasen",North,3045.84,17,17
+JH-15430,"Jennifer Halladay",North,3028.8,20,18
+MS-17770,"Maxwell Schwartz",North,2898.21,21,19
+EB-13975,"Erica Bern",North,2859.57,22,20
+BE-11410,"Bobby Elias",North,2842.83,23,21
+CM-12655,"Corinna Mitchell",North,2830.425,24,22
+CC-12370,"Christopher Conant",North,2698.65,25,23
+SA-20830,"Sue Ann Reed",North,2624.04,26,24
+NS-18505,"Neola Schneider",North,2582.16,27,25
+DK-13375,"Dennis Kane",North,2550,28,26
+DJ-13420,"Denny Joy",North,2528.26,29,27
+JF-15415,"Jennifer Ferguson",North,2518.95,30,28
+AT-10435,"Alyssa Tate",North,2455.88,31,29
+CY-12745,"Craig Yedwab",North,2365.6592,32,30
+YC-21895,"Yoseph Carroll",North,2291.814,33,31
+BD-11560,"Brendan Dodson",North,2285.7,34,32
+BG-11695,"Brooke Gillingham",North,2226.816,35,33
+JM-15865,"John Murray",North,2226.616,36,34
+JF-15295,"Jason Fortune-",North,2198.7,37,35
+LR-16915,"Lena Radford",North,2145.72,38,36
+CC-12100,"Chad Cunningham",North,2142.3,39,37
+EM-13960,"Eric Murdock",North,2130.105,40,38
+JW-16075,"Julia West",North,2124.5,41,39
+JM-15580,"Jill Matthias",North,2124.5,41,39
+CM-12385,"Christopher Martinez",North,2120.8,43,40
+TP-21130,"Theone Pippenger",North,2120.7,44,41
+JL-15505,"Jeremy Lonsdale",North,2115.216,45,42
+EG-13900,"Emily Grady",North,2111.97,46,43
+PF-19225,"Phillip Flathmann",North,2092.752,47,44
+HR-14770,"Hallie Redmond",North,2077.32,48,45
+AW-10930,"Arthur Wiediger",North,2019.6,49,46
+AH-10075,"Adam Hart",North,2003.52,50,47
+PJ-19015,"Pauline Johnson",North,1983.015,51,48
+NF-18595,"Nicole Fjeld",North,1940.064,52,49
+EB-13930,"Eric Barreto",North,1908.18,53,50
+AY-10555,"Andy Yotov",North,1891.5,54,51
+EL-13735,"Ed Ludwig",North,1791.06,55,52
+DB-13405,"Denny Blanton",North,1770.67156,56,53
+SK-19990,"Sally Knutson",North,1755.6019999999999,57,54
+CS-12490,"Cindy Schnelling",North,1731.072,58,55
+NP-18325,"Naresj Patel",North,1713.84,59,56
+VP-21760,"Victoria Pisteka",North,1704.87,60,57
+EM-14200,"Evan Minnotte",North,1704,61,58
+AF-10885,"Art Foster",North,1703.14688,62,59
+AS-10090,"Adam Shillingsburg",North,1699.83,63,60
+AG-10525,"Andy Gerbode",North,1697.584,64,61
+TC-21145,"Theresa Coyne",North,1696.4,65,62
+MS-17830,"Melanie Seite",North,1694.25,66,63
+GR-14560,"Georgia Rosenberg",North,1690.8000000000002,67,64
+EP-13915,"Emily Phan",North,1685.90144,68,65
+FH-14350,"Fred Harton",North,1674.45,69,66
+RM-19375,"Raymond Messe",North,1614.87,70,67
+RW-19540,"Rick Wilson",North,1590.9,71,68
+AB-10060,"Adam Bellavance",North,1578.636,72,69
+KW-16435,"Katrina Willman",North,1567.44,73,70
+TS-21610,"Troy Staebel",North,1560.24,74,71
+MY-17380,"Maribeth Yedwab",North,1533.15,75,72
+NZ-18565,"Nick Zandusky",North,1508.04,76,73
+MH-17290,"Marc Harrigan",North,1448.16,77,74
+SF-20200,"Sarah Foster",North,1413.45,78,75
+SC-20575,"Sonia Cooley",North,1410.4,79,76
+DL-13315,"Delfina Latchford",North,1399.113,80,77
+ND-18370,"Natalie DeCherney",North,1393.524,81,78
+KC-16675,"Kimberly Carter",North,1388.73,82,79
+RC-19825,"Roy Collins",North,1384.29,83,80
+NM-18520,"Neoma Murray",North,1321.92,84,81
+TS-21370,"Todd Sumrall",North,1314.45,85,82
+DH-13675,"Duane Huffman",North,1314.45,85,82
+SC-20440,"Shaun Chance",North,1308.48,87,83
+CS-11950,"Carlos Soltero",North,1293.675,88,84
+KN-16450,"Kean Nguyen",North,1290.656,89,85
+BM-11785,"Bryan Mills",North,1278,90,86
+PG-18895,"Paul Gonzalez",North,1276.968,91,87
+LF-17185,"Luke Foster",North,1275,92,88
+TG-21640,"Trudy Glocke",North,1274.7,93,89
+EH-14005,"Erica Hernandez",North,1266.03,94,90
+BT-11395,"Bill Tyler",North,1248.84,95,91
+BG-11035,"Barry Gonzalez",North,1245,96,92
+CM-12235,"Chris McAfee",North,1237.44,97,93
+JD-16150,"Justin Deggeller",North,1233.63,98,94
+RK-19300,"Ralph Kennedy",North,1219.04,99,95
+JL-15175,"James Lanier",North,1207.08,100,96
+TW-21025,"Tamara Willingham",North,1199.76,101,97
+BS-11665,"Brian Stugart",North,1196.3,102,98
+AH-10120,"Adrian Hane",North,1184.0272,103,99
+CC-12430,"Chuck Clark",North,1125.6,104,100
+AA-10375,"Allen Armold",North,1121.94,105,101
+EA-14035,"Erin Ashbrook",North,1060.8,106,102
+ON-18715,"Odella Nelson",North,1022.56,107,103
+DC-13285,"Debra Catini",North,1011.696,108,104
+NW-18400,"Natalie Webber",North,1003.34928,109,105
+NG-18430,"Nathan Gelder",North,1002.6,110,106
+MA-17560,"Matt Abelman",North,993.66,111,107
+CM-12715,"Craig Molinari",North,976.96,112,108
+DG-13300,"Deirdre Greer",North,935.5,113,109
+DB-13210,"Dean Braden",North,935.172,114,110
+PR-18880,"Patrick Ryan",North,915.68,115,111
+RB-19330,"Randy Bradley",North,908.608,116,112
+JB-15400,"Jennifer Braxton",North,868.95,117,113
+ME-17320,"Maria Etezadi",North,856.68,118,114
+VD-21670,"Valerie Dominguez",North,852.48,119,115
+LS-17245,"Lynn Smith",North,849.8,120,116
+ML-17410,"Maris LaWare",North,846.6,121,117
+AR-10345,"Alex Russell",North,836.928,122,118
+DK-12985,"Darren Koutras",North,825.792,123,119
+FH-14275,"Frank Hawley",North,811.23,124,120
+JP-15460,"Jennifer Patt",North,791.93296,125,121
+PW-19030,"Pauline Webber",North,788.4,126,122
+AH-10030,"Aaron Hawkins",North,780.608,127,123
+LC-16885,"Lena Creighton",North,775.536,128,124
+KB-16405,"Katrina Bavinger",North,766.95,129,125
+LD-16855,"Lela Donovan",North,761.73348,130,126
+PK-18910,"Paul Knutson",North,752.21256,131,127
+JK-15325,"Jason Klamczynski",North,709.69776,132,128
+LS-17230,"Lycoris Saunders",North,701.47424,133,129
+MS-17365,"Maribeth Schnelling",North,677.76,134,130
+MM-17920,"Michael Moore",North,672.448,135,131
+SL-20155,"Sara Luxemburg",North,585.456,136,132
+DM-13525,"Don Miller",North,578.2,137,133
+BP-11185,"Ben Peterman",North,554.526,138,134
+SC-20845,"Sung Chung",North,533.22,139,135
+CV-12805,"Cynthia Voltz",North,520.8,140,136
+MZ-17335,"Maria Zettner",North,321.728,141,137
+CS-11845,"Cari Sayre","North Asia",7396.860000000001,1,1
+CA-11965,"Carol Adams","North Asia",6998.64,2,2
+Dp-13240,"Dean percer","North Asia",6677.070000000001,3,3
+PF-19120,"Peter Fuller","North Asia",6521.04,4,4
+PB-19210,"Phillip Breyer","North Asia",6150.839999999999,5,5
+CM-12160,"Charles McCrossin","North Asia",5737.5,6,6
+JL-15835,"John Lee","North Asia",5211.12,7,7
+DB-13405,"Denny Blanton","North Asia",5049,8,8
+BN-11470,"Brad Norvell","North Asia",4908.18,9,9
+GW-14605,"Giulietta Weimer","North Asia",4660.788,10,10
+MO-17800,"Meg O'Connel","North Asia",4306.32,11,11
+VG-21805,"Vivek Grady","North Asia",4260.972,12,12
+SB-20170,"Sarah Bern","North Asia",4163.73,13,13
+BT-11680,"Brian Thompson","North Asia",3967.6800000000003,14,14
+JK-15325,"Jason Klamczynski","North Asia",3811.38,15,15
+HD-14785,"Harold Dahlen","North Asia",3770.97,16,16
+RO-19780,"Rose O'Brian","North Asia",3670.8,17,17
+CL-11890,"Carl Ludwig","North Asia",3547.44,18,18
+AP-10915,"Arthur Prichep","North Asia",3520.8599999999997,19,19
+QJ-19255,"Quincy Jones","North Asia",3391.74,20,20
+DB-13060,"Dave Brooks","North Asia",3318.6000000000004,21,21
+AS-10225,"Alan Schoenberger","North Asia",3298.26,22,22
+CD-11920,"Carlos Daly","North Asia",3272.01,23,23
+AR-10510,"Andrew Roberts","North Asia",3271.2,24,24
+BW-11110,"Bart Watters","North Asia",3238.305,25,25
+SZ-20035,"Sam Zeldin","North Asia",3200.04,26,26
+GM-14440,"Gary McGarr","North Asia",3180.75,27,27
+MG-17695,"Maureen Gnade","North Asia",3048.15,28,28
+CT-11995,"Carol Triggs","North Asia",3038.64,29,29
+SO-20335,"Sean O'Donnell","North Asia",3000.78,30,30
+TS-21505,"Tony Sayre","North Asia",2906.4,31,31
+JH-15910,"Jonathan Howell","North Asia",2888.76,32,32
+JG-15805,"John Grady","North Asia",2736.45,33,33
+RB-19360,"Raymond Buch","North Asia",2637.3599999999997,34,34
+JF-15415,"Jennifer Ferguson","North Asia",2614.689,35,35
+GA-14725,"Guy Armstrong","North Asia",2605.92,36,36
+LH-17155,"Logan Haushalter","North Asia",2605.392,37,37
+NL-18310,"Nancy Lomonaco","North Asia",2571.12,38,38
+AG-10495,"Andrew Gjertsen","North Asia",2518.95,39,39
+AC-10420,"Alyssa Crouse","North Asia",2470.5,40,40
+BE-11335,"Bill Eplett","North Asia",2415.42,41,41
+NM-18445,"Nathan Mautz","North Asia",2338.92,42,42
+ML-17410,"Maris LaWare","North Asia",2332.95,43,43
+MM-17920,"Michael Moore","North Asia",2330.64,44,44
+RA-19885,"Ruben Ausman","North Asia",2301,45,45
+DK-13090,"Dave Kipp","North Asia",2272.86,46,46
+HJ-14875,"Heather Jas","North Asia",2214.849,47,47
+MW-18220,"Mitch Webber","North Asia",2182.68,48,48
+NF-18595,"Nicole Fjeld","North Asia",2173.5,49,49
+MH-17440,"Mark Haberlin","North Asia",2066.4,50,50
+PL-18925,"Paul Lucas","North Asia",2063.4,51,51
+KD-16495,"Keith Dawkins","North Asia",2063.4,51,51
+TW-21025,"Tamara Willingham","North Asia",2018.88,53,52
+PO-19195,"Phillina Ober","North Asia",2018.331,54,53
+AG-10270,"Alejandro Grove","North Asia",1962,55,54
+KD-16270,"Karen Daniels","North Asia",1961.82,56,55
+JW-15955,"Joni Wasserman","North Asia",1944.9,57,56
+CP-12085,"Cathy Prescott","North Asia",1926.72,58,57
+BV-11245,"Benjamin Venier","North Asia",1904.4,59,58
+ME-17320,"Maria Etezadi","North Asia",1895.67,60,59
+MP-18175,"Mike Pelletier","North Asia",1888.236,61,60
+PN-18775,"Parhena Norris","North Asia",1860,62,61
+MF-17665,"Maureen Fritzler","North Asia",1839.18,63,62
+MG-17890,"Michael Granlund","North Asia",1828.35,64,63
+CJ-11875,"Carl Jackson","North Asia",1821.6,65,64
+AF-10870,"Art Ferguson","North Asia",1781.19,66,65
+EM-13825,"Elizabeth Moffitt","North Asia",1776.48,67,66
+CC-12475,"Cindy Chapman","North Asia",1773.72,68,67
+TP-21130,"Theone Pippenger","North Asia",1760.43,69,68
+JE-15475,"Jeremy Ellison","North Asia",1743.96,70,69
+CC-12610,"Corey Catlett","North Asia",1729.14,71,70
+CM-11935,"Carlos Meador","North Asia",1682.91,72,71
+LH-17020,"Lisa Hazard","North Asia",1583.7,73,72
+JM-15250,"Janet Martin","North Asia",1581.48,74,73
+BG-11035,"Barry Gonzalez","North Asia",1581.03,75,74
+FM-14380,"Fred McMath","North Asia",1527.12,76,75
+KB-16585,"Ken Black","North Asia",1521,77,76
+PG-18820,"Patrick Gardner","North Asia",1501.2,78,77
+VS-21820,"Vivek Sundaresam","North Asia",1455.12,79,78
+LA-16780,"Laura Armstrong","North Asia",1447.44,80,79
+SJ-20215,"Sarah Jordon","North Asia",1446.6,81,80
+MN-17935,"Michael Nguyen","North Asia",1429.05,82,81
+JE-15715,"Joe Elijah","North Asia",1358.28,83,82
+RF-19345,"Randy Ferguson","North Asia",1353.6,84,83
+JR-15670,"Jim Radford","North Asia",1317.9,85,84
+GH-14665,"Greg Hansen","North Asia",1296.24,86,85
+SC-20845,"Sung Chung","North Asia",1278,87,86
+HA-14920,"Helen Andreada","North Asia",1275,88,87
+DV-13465,"Dianna Vittorini","North Asia",1274.7,89,88
+BM-11785,"Bryan Mills","North Asia",1274.16,90,89
+BF-10975,"Barbara Fisher","North Asia",1273.56,91,90
+ED-13885,"Emily Ducich","North Asia",1269.9,92,91
+RW-19690,"Robert Waldorf","North Asia",1266.36,93,92
+BT-11395,"Bill Tyler","North Asia",1243.98,94,93
+NF-18385,"Natalie Fritzler","North Asia",1241.28,95,94
+GH-14425,"Gary Hwang","North Asia",1236.33,96,95
+KE-16420,"Katrina Edelman","North Asia",1168.65,97,96
+MT-17815,"Meg Tillman","North Asia",1157.58,98,97
+RD-19900,"Ruben Dartt","North Asia",1155.69,99,98
+GM-14695,"Greg Maxwell","North Asia",1141.8,100,99
+CV-12805,"Cynthia Voltz","North Asia",1134.81,101,100
+CJ-12010,"Caroline Jumper","North Asia",1063.44,102,101
+ES-14080,"Erin Smith","North Asia",1052.31,103,102
+DG-13300,"Deirdre Greer","North Asia",1038.492,104,103
+AB-10015,"Aaron Bergman","North Asia",1024.68,105,104
+BS-11590,"Brendan Sweed","North Asia",1001.88,106,105
+HG-14965,"Henry Goldwyn","North Asia",1001.7,107,106
+PS-19045,"Penelope Sewall","North Asia",1001.7,107,106
+SL-20155,"Sara Luxemburg","North Asia",972.615,109,107
+SF-20065,"Sandra Flanagan","North Asia",954.36,110,108
+MM-17260,"Magdelene Morse","North Asia",910.35,111,109
+MC-17575,"Matt Collins","North Asia",900.72,112,110
+NF-18475,"Neil FranzÃ¶sisch","North Asia",899.55,113,111
+VW-21775,"Victoria Wilson","North Asia",871.71,114,112
+PS-18970,"Paul Stevenson","North Asia",810.72,115,113
+VM-21685,"Valerie Mitchum","North Asia",803.52,116,114
+RR-19525,"Rick Reed","North Asia",791.19,117,115
+CG-12040,"Catherine Glotzbach","North Asia",776.25,118,116
+EB-13840,"Ellis Ballard","North Asia",774.18,119,117
+SC-20680,"Steve Carroll","North Asia",724.8,120,118
+SV-20935,"Susan Vittorini","North Asia",703.35,121,119
+JM-15580,"Jill Matthias","North Asia",696.75,122,120
+TZ-21445,"Tom Zandusky","North Asia",617.55,123,121
+NR-18550,"Nick Radford","North Asia",616.44,124,122
+BF-11005,"Barry Franz","North Asia",404.73,125,123
+DP-13105,"Dave Poirier",Oceania,7569.8279999999995,1,1
+AS-10630,"Ann Steele",Oceania,6439.8,2,2
+DR-12940,"Daniel Raglin",Oceania,5801.463,3,3
+SC-20305,"Sean Christensen",Oceania,5759.964,4,4
+MB-17305,"Maria Bertelson",Oceania,5486.67,5,5
+MB-18085,"Mick Brown",Oceania,5244.84,6,6
+CR-12730,"Craig Reiter",Oceania,5175.171,7,7
+BE-11455,"Brad Eason",Oceania,4953.366,8,8
+TA-21385,"Tom Ashbrook",Oceania,4864.32,9,9
+CR-12625,"Corey Roper",Oceania,4479.938999999999,10,10
+GB-14530,"George Bell",Oceania,4448.223,11,11
+AH-10585,"Angele Hood",Oceania,4206.0869999999995,12,12
+MW-18220,"Mitch Webber",Oceania,4191.507,13,13
+KN-16390,"Katherine Nockton",Oceania,4099.68,14,14
+DB-13060,"Dave Brooks",Oceania,3739.176,15,15
+JW-16075,"Julia West",Oceania,3720,16,16
+JR-16210,"Justin Ritter",Oceania,3709.395,17,17
+NH-18610,"Nicole Hansen",Oceania,3694.68,18,18
+BS-11665,"Brian Stugart",Oceania,3653.316,19,19
+MS-17530,"MaryBeth Skach",Oceania,3606.336,20,20
+CG-12520,"Claire Gute",Oceania,3569.643,21,21
+JM-15655,"Jim Mitchum",Oceania,3550.527,22,22
+RW-19540,"Rick Wilson",Oceania,3524.472,23,23
+CM-12235,"Chris McAfee",Oceania,3139.128,24,24
+RP-19270,"Rachel Payne",Oceania,3068.361,25,25
+RE-19405,"Ricardo Emerson",Oceania,3024.189,26,26
+CD-12280,"Christina DeMoss",Oceania,2993.025,27,27
+SV-20815,"Stuart Van",Oceania,2951.991,28,28
+SW-20755,"Steven Ward",Oceania,2897.91,29,29
+RF-19735,"Roland Fjeld",Oceania,2892.105,30,30
+NZ-18565,"Nick Zandusky",Oceania,2891.7,31,31
+PF-19120,"Peter Fuller",Oceania,2885.085,32,32
+SC-20050,"Sample Company A",Oceania,2875.095,33,33
+DL-12865,"Dan Lawera",Oceania,2875.095,33,33
+KN-16450,"Kean Nguyen",Oceania,2863.35,35,34
+JH-15820,"John Huston",Oceania,2863.35,35,34
+CM-12445,"Chuck Magee",Oceania,2841.66,37,35
+TS-21205,"Thomas Seio",Oceania,2763.9359999999997,38,36
+EL-13735,"Ed Ludwig",Oceania,2634.552,39,37
+GH-14425,"Gary Hwang",Oceania,2619,40,38
+SB-20290,"Sean Braxton",Oceania,2614.689,41,39
+HD-14785,"Harold Dahlen",Oceania,2583.18,42,40
+JS-15685,"Jim Sink",Oceania,2565.594,43,41
+PO-18850,"Patrick O'Brill",Oceania,2544.24,44,42
+GK-14620,"Grace Kelly",Oceania,2533.92,45,43
+DL-13330,"Denise Leinenbach",Oceania,2520.4230000000002,46,44
+RB-19360,"Raymond Buch",Oceania,2398.374,47,45
+CJ-11875,"Carl Jackson",Oceania,2383.857,48,46
+GA-14515,"George Ashbrook",Oceania,2367.36,49,47
+TC-21145,"Theresa Coyne",Oceania,2308.5,50,48
+BM-11575,"Brendan Murry",Oceania,2301.138,51,49
+BD-11500,"Bradley Drucker",Oceania,2300.076,52,50
+MD-17860,"Michael Dominguez",Oceania,2293.488,53,51
+MG-17875,"Michael Grace",Oceania,2220.534,54,52
+EH-14185,"Evan Henry",Oceania,2131.245,55,53
+PS-18970,"Paul Stevenson",Oceania,2125.32,56,54
+AM-10705,"Anne McFarland",Oceania,2074.734,57,55
+NL-18310,"Nancy Lomonaco",Oceania,2046.96,58,56
+AB-10015,"Aaron Bergman",Oceania,2046.195,59,57
+KM-16225,"Kalyca Meade",Oceania,2042.82,60,58
+PB-19105,"Peter BÃ¼hler",Oceania,2015.496,61,59
+BH-11710,"Brosina Hoffman",Oceania,1976.562,62,60
+GD-14590,"Giulietta Dortch",Oceania,1953.666,63,61
+CM-12115,"Chad McGuire",Oceania,1943.19,64,62
+DW-13480,"Dianna Wilson",Oceania,1921.968,65,63
+BC-11125,"Becky Castell",Oceania,1917.36,66,64
+RD-19930,"Russell D'Ascenzo",Oceania,1900.584,67,65
+VS-21820,"Vivek Sundaresam",Oceania,1894.536,68,66
+PB-19210,"Phillip Breyer",Oceania,1887.84,69,67
+CS-12355,"Christine Sundaresam",Oceania,1884.4919999999997,70,68
+CS-12175,"Charles Sheldon",Oceania,1863,71,69
+BD-11635,"Brian Derr",Oceania,1859.13,72,70
+NC-18625,"Noah Childs",Oceania,1847.52,73,71
+MR-17545,"Mathew Reese",Oceania,1837.56,74,72
+JM-15580,"Jill Matthias",Oceania,1836,75,73
+ST-20530,"Shui Tom",Oceania,1832.607,76,74
+TS-21340,"Toby Swindell",Oceania,1822.08,77,75
+PK-19075,"Pete Kriz",Oceania,1809.255,78,76
+NC-18340,"Nat Carroll",Oceania,1788.822,79,77
+DM-13015,"Darrin Martin",Oceania,1754.298,80,78
+MP-18175,"Mike Pelletier",Oceania,1725.462,81,79
+MW-18235,"Mitch Willingham",Oceania,1721.25,82,80
+RR-19315,"Ralph Ritter",Oceania,1718.172,83,81
+SN-20710,"Steve Nguyen",Oceania,1709.235,84,82
+BF-11080,"Bart Folk",Oceania,1704.996,85,83
+AB-10105,"Adrian Barton",Oceania,1703.025,86,84
+JK-15325,"Jason Klamczynski",Oceania,1695.87,87,85
+BM-11140,"Becky Martin",Oceania,1679.616,88,86
+BD-11605,"Brian Dahlen",Oceania,1656.72,89,87
+KB-16585,"Ken Black",Oceania,1652.4,90,88
+MY-18295,"Muhammed Yedwab",Oceania,1649.214,91,89
+DL-12925,"Daniel Lacy",Oceania,1641.087,92,90
+RL-19615,"Rob Lucas",Oceania,1637.01,93,91
+AR-10570,"Anemone Ratner",Oceania,1612.845,94,92
+LC-16885,"Lena Creighton",Oceania,1601.64,95,93
+TH-21235,"Tiffany House",Oceania,1596.51,96,94
+CS-12130,"Chad Sievert",Oceania,1586.412,97,95
+PO-19195,"Phillina Ober",Oceania,1582.2,98,96
+GM-14440,"Gary McGarr",Oceania,1536.471,99,97
+BS-11755,"Bruce Stewart",Oceania,1535.814,100,98
+AH-10075,"Adam Hart",Oceania,1534.869,101,99
+EM-13810,"Eleni McCrary",Oceania,1508.04,102,100
+CK-12595,"Clytie Kelty",Oceania,1460.28,103,101
+JD-16015,"Joy Daniels",Oceania,1458.96,104,102
+ZC-21910,"Zuschuss Carroll",Oceania,1411.02,105,103
+RA-19915,"Russell Applegate",Oceania,1403.082,106,104
+HL-15040,"Hunter Lopez",Oceania,1336.356,107,105
+KS-16300,"Karen Seio",Oceania,1320.624,108,106
+PH-18790,"Patricia Hirasaki",Oceania,1308.48,109,107
+SP-20545,"Sibella Parks",Oceania,1286.145,110,108
+JD-16150,"Justin Deggeller",Oceania,1284.822,111,109
+EM-13960,"Eric Murdock",Oceania,1266.96,112,110
+LW-17215,"Luke Weiss",Oceania,1241.001,113,111
+BT-11395,"Bill Tyler",Oceania,1241.001,113,111
+AI-10855,"Arianne Irving",Oceania,1229.904,115,112
+FC-14245,"Frank Carlisle",Oceania,1221.561,116,113
+FC-14335,"Fred Chung",Oceania,1201.095,117,114
+LC-17050,"Liz Carlisle",Oceania,1136.664,118,115
+XP-21865,"Xylona Preis",Oceania,1111.725,119,116
+JK-16090,"Juliana Krohn",Oceania,1111.725,119,116
+DW-13540,"Don Weiss",Oceania,1058.022,121,117
+CC-12550,"Clay Cheatham",Oceania,1027.728,122,118
+JC-16105,"Julie Creighton",Oceania,953.82,123,119
+CM-12385,"Christopher Martinez",Oceania,952.29,124,120
+LP-17080,"Liz Pelletier",Oceania,935.172,125,121
+AP-10720,"Anne Pryor",Oceania,914.28,126,122
+SM-20905,"Susan MacKendrick",Oceania,911.574,127,123
+BB-11545,"Brenda Bowman",Oceania,891.756,128,124
+VT-21700,"Valerie Takahito",Oceania,877.02,129,125
+KM-16375,"Katherine Murray",Oceania,859.68,130,126
+RB-19465,"Rick Bensley",Oceania,843.318,131,127
+ML-18040,"Michelle Lonsdale",Oceania,825.12,132,128
+JC-15775,"John Castell",Oceania,819.936,133,129
+VP-21730,"Victor Preis",Oceania,808.731,134,130
+AF-10885,"Art Foster",Oceania,776.412,135,131
+SH-19975,"Sally Hughsby",Oceania,759.78,136,132
+CG-12040,"Catherine Glotzbach",Oceania,759.06,137,133
+RD-19480,"Rick Duston",Oceania,757.08,138,134
+SF-20965,"Sylvia Foulston",Oceania,755.73,139,135
+HR-14830,"Harold Ryan",Oceania,750.195,140,136
+AG-10270,"Alejandro Grove",Oceania,730.32,141,137
+MH-18025,"Michelle Huthwaite",Oceania,689.094,142,138
+PM-19135,"Peter McVee",Oceania,660.69,143,139
+CA-12265,"Christina Anderson",Oceania,607.32,144,140
+CL-12700,"Craig Leslie",Oceania,556.704,145,141
+FM-14290,"Frank Merwin",Oceania,543.186,146,142
+AS-10240,"Alan Shonely",Oceania,538.488,147,143
+JM-16195,"Justin MacKendrick",Oceania,528.93,148,144
+MY-17380,"Maribeth Yedwab",Oceania,523.8,149,145
+SB-20170,"Sarah Bern",Oceania,512.568,150,146
+JH-15430,"Jennifer Halladay",Oceania,504,151,147
+PJ-18835,"Patrick Jones",South,8784.69,1,1
+GT-14635,"Grant Thornton",South,7999.98,2,2
+CM-12385,"Christopher Martinez",South,6354.95,3,3
+SS-20140,"Saphhira Shifley",South,6150.86,4,4
+AT-10435,"Alyssa Tate",South,4627.368,5,5
+PS-19045,"Penelope Sewall",South,4368.98,6,6
+PO-18850,"Patrick O'Brill",South,4367.896,7,7
+JH-15985,"Joseph Holt",South,4297.644,8,8
+VF-21715,"Vicky Freymann",South,4291.35,9,9
+GM-14695,"Greg Maxwell",South,4164.05,10,10
+JE-15610,"Jim Epp",South,4123.87,11,11
+JL-15835,"John Lee",South,4024.965,12,12
+SP-20920,"Susan Pistek",South,3979.29,13,13
+ME-17320,"Maria Etezadi",South,3881.79,14,14
+TB-21175,"Thomas Boland",South,3823.19,15,15
+DK-12835,"Damala Kotsonis",South,3801.63,16,16
+JF-15295,"Jason Fortune-",South,3707.658,17,17
+RF-19345,"Randy Ferguson",South,3526.26,18,18
+JH-16180,"Justin Hirsh",South,3500.376,19,19
+KH-16690,"Kristen Hastings",South,3499.93,20,20
+JH-15820,"John Huston",South,3473.14,21,21
+DJ-13420,"Denny Joy",South,3399.9840000000004,22,22
+VT-21700,"Valerie Takahito",South,3393.12,23,23
+JK-15730,"Joe Kamberova",South,3327.58,24,24
+RD-19585,"Rob Dowd",South,3303.96,25,25
+MD-17350,"Maribeth Dona",South,3172.14,26,26
+KW-16435,"Katrina Willman",South,3080,27,27
+RB-19570,"Rob Beeghly",South,3063.27,28,28
+SB-20185,"Sarah Brown",South,3044.8,29,29
+MC-17425,"Mark Cousins",South,3040,30,30
+BD-11500,"Bradley Drucker",South,2939.93,31,31
+BG-11035,"Barry Gonzalez",South,2927.28,32,32
+BV-11245,"Benjamin Venier",South,2879.82,33,33
+BM-11785,"Bryan Mills",South,2863.35,34,34
+MG-17695,"Maureen Gnade",South,2847.36,35,35
+CJ-12010,"Caroline Jumper",South,2803.92,36,36
+MW-18235,"Mitch Willingham",South,2715.93,37,37
+AA-10315,"Alex Avila",South,2713.41,38,38
+VP-21760,"Victoria Pisteka",South,2711.7,39,39
+DM-13345,"Denise Monton",South,2690.97,40,40
+ZC-21910,"Zuschuss Carroll",South,2683.8,41,41
+SB-20290,"Sean Braxton",South,2671.41,42,42
+GH-14410,"Gary Hansen",South,2663.631,43,43
+QJ-19255,"Quincy Jones",South,2593.8,44,44
+GZ-14470,"Gary Zandusky",South,2553.18,45,45
+AR-10510,"Andrew Roberts",South,2546.46,46,46
+BW-11110,"Bart Watters",South,2477.55,47,47
+ES-14020,"Erica Smith",South,2476.08,48,48
+AB-10060,"Adam Bellavance",South,2472.66,49,49
+BG-11740,"Bruce Geld",South,2461.06,50,50
+GK-14620,"Grace Kelly",South,2423.54,51,51
+JF-15565,"Jill Fjeld",South,2392.08,52,52
+NM-18520,"Neoma Murray",South,2342.4,53,53
+RB-19795,"Ross Baird",South,2332.96,54,54
+PV-18985,"Paul Van Hugh",South,2297.96,55,55
+FH-14365,"Fred Hopkins",South,2295,56,56
+CR-12730,"Craig Reiter",South,2220.5519999999997,57,57
+AB-10150,"Aimee Bixby",South,2219.184,58,58
+DK-13090,"Dave Kipp",South,2188.05,59,59
+TS-21340,"Toby Swindell",South,2171.3,60,60
+KE-16420,"Katrina Edelman",South,2147.6,61,61
+RA-19285,"Ralph Arnett",South,2104.74,62,62
+JD-15895,"Jonathan Doherty",South,2104.55,63,63
+BP-11230,"Benjamin Patterson",South,2080.32,64,64
+BT-11395,"Bill Tyler",South,2060.7,65,65
+OT-18730,"Olvera Toch",South,2056.95,66,66
+AR-10345,"Alex Russell",South,1970.0639999999999,67,67
+RK-19300,"Ralph Kennedy",South,1938.24,68,68
+GM-14440,"Gary McGarr",South,1911.2298799999999,69,69
+DJ-13630,"Doug Jacobs",South,1888.7,70,70
+FC-14245,"Frank Carlisle",South,1869.72,71,71
+LT-16765,"Larry Tron",South,1856.34,72,72
+GT-14710,"Greg Tran",South,1838.52,73,73
+IM-15070,"Irene Maddox",South,1819.86,74,74
+RB-19330,"Randy Bradley",South,1814.25,75,75
+PS-18970,"Paul Stevenson",South,1792.4,76,76
+CC-12610,"Corey Catlett",South,1782.89,77,77
+JB-16045,"Julia Barnett",South,1770.2524,78,78
+DB-13210,"Dean Braden",South,1717.848,79,79
+CM-12115,"Chad McGuire",South,1715.91,80,80
+VG-21790,"Vivek Gonzalez",South,1682.748,81,81
+MV-17485,"Mark Van Huff",South,1676.4569999999999,82,82
+AC-10450,"Amy Cox",South,1665.62,83,83
+NS-18505,"Neola Schneider",South,1655.96144,84,84
+MM-17920,"Michael Moore",South,1652.94,85,85
+HA-14920,"Helen Andreada",South,1604.8359999999998,86,86
+CM-11935,"Carlos Meador",South,1570.6,87,87
+FM-14215,"Filia McAdams",South,1552.5,88,88
+AP-10720,"Anne Pryor",South,1532.1,89,89
+PC-19000,"Pauline Chand",South,1523.664,90,90
+SP-20860,"Sung Pak",South,1523.46696,91,91
+CK-12205,"Chloris Kastensmidt",South,1513.56,92,92
+MH-18025,"Michelle Huthwaite",South,1504.52,93,93
+TB-21520,"Tracy Blumstein",South,1482.873,94,94
+EB-13705,"Ed Braxton",South,1460.5,95,95
+LH-16900,"Lena Hernandez",South,1455.08,96,96
+FO-14305,"Frank Olsen",South,1441.3,97,97
+SM-20005,"Sally Matthias",South,1411.2,98,98
+AH-10210,"Alan Hwang",South,1403.36,99,99
+CS-11845,"Cari Sayre",South,1401.84,100,100
+JD-16060,"Julia Dunbar",South,1392.633,101,101
+CJ-11875,"Carl Jackson",South,1375.6,102,102
+CL-11890,"Carl Ludwig",South,1363.2,103,103
+JS-15880,"John Stevenson",South,1350.12,104,104
+KC-16255,"Karen Carlisle",South,1319.96,105,105
+DL-12925,"Daniel Lacy",South,1299.99,106,106
+SC-20725,"Steven Cartwright",South,1274.24,107,107
+PF-19165,"Philip Fox",South,1266.86,108,108
+EB-13975,"Erica Bern",South,1264.466,109,109
+NF-18385,"Natalie Fritzler",South,1256.22,110,110
+NH-18610,"Nicole Hansen",South,1245.86,111,111
+JL-15175,"James Lanier",South,1236.48,112,112
+SE-20110,"Sanjit Engle",South,1232.28,113,113
+RA-19915,"Russell Applegate",South,1216.53,114,114
+LL-16840,"Lauren Leatherbury",South,1196.86,115,115
+PB-19105,"Peter BÃ¼hler",South,1161.16,116,116
+BB-11545,"Brenda Bowman",South,1158.12,117,117
+SW-20275,"Scott Williamson",South,1145.232,118,118
+SP-20650,"Stephanie Phelps",South,1123.08,119,119
+VB-21745,"Victoria Brennan",South,1115.37,120,120
+SC-20305,"Sean Christensen",South,1091.25,121,121
+AG-10330,"Alex Grayson",South,1052.16,122,122
+KB-16585,"Ken Black",South,1013.832,123,123
+JE-15715,"Joe Elijah",South,1012.68,124,124
+BS-11365,"Bill Shonely",South,997.8004,125,125
+PO-19195,"Phillina Ober",South,983.88,126,126
+HE-14800,"Harold Engle",South,980.32,127,127
+MA-17560,"Matt Abelman",South,972.81048,128,128
+JK-16090,"Juliana Krohn",South,954.09,129,129
+DB-13555,"Dorothy Badders",South,942.784,130,130
+BT-11485,"Brad Thomas",South,932.985,131,131
+DM-13015,"Darrin Martin",South,925.02,132,132
+MC-17575,"Matt Collins",South,919.26,133,133
+KD-16270,"Karen Daniels",South,897.48,134,134
+ER-13855,"Elpida Rittenbach",South,876.3,135,135
+MG-18205,"Mitch Gastineau",South,875.22,136,136
+BM-11140,"Becky Martin",South,874.68,137,137
+EH-13945,"Eric Hoffmann",South,874.02,138,138
+DK-12985,"Darren Koutras",South,865.9,139,139
+MV-18190,"Mike Vittorini",South,863.928,140,140
+AF-10870,"Art Ferguson",South,856.92,141,141
+EH-14005,"Erica Hernandez",South,845.208,142,142
+JM-16195,"Justin MacKendrick",South,826,143,143
+JK-15370,"Jay Kimmel",South,820.08,144,144
+CC-12670,"Craig Carreira",South,803.52,145,145
+CC-12370,"Christopher Conant",South,803.52,145,145
+RD-19930,"Russell D'Ascenzo",South,795.6,147,146
+JS-15595,"Jill Stevenson",South,783.96,148,147
+Co-12640,Corey-Lock,South,764.928,149,148
+CG-12520,"Claire Gute",South,731.94,150,149
+VP-21730,"Victor Preis",South,721.8534,151,150
+TC-21295,"Toby Carlisle",South,695.7,152,151
+AS-10045,"Aaron Smayling",South,695.7,152,151
+MB-18085,"Mick Brown",South,627.168,154,152
+AF-10885,"Art Foster",South,599.88,155,153
+JB-16000,"Joy Bell-",South,595.17,156,154
+TP-21130,"Theone Pippenger",South,584.82,157,155
+CL-12700,"Craig Leslie",South,576.2,158,156
+LP-17095,"Liz Preis",South,512.76,159,157
+CC-12475,"Cindy Chapman",South,498.36,160,158
+RO-19780,"Rose O'Brian",South,497.88,161,159
+TS-21430,"Tom Stivers",South,474.984,162,160
+LA-16780,"Laura Armstrong",South,467.04,163,161
+BS-11590,"Brendan Sweed",South,395.44752,164,162
+EM-14200,"Evan Minnotte","Southeast Asia",6546.1038,1,1
+AM-10705,"Anne McFarland","Southeast Asia",5449.5126,2,2
+DK-12895,"Dana Kaydos","Southeast Asia",5090.3958,3,3
+AA-10480,"Andrew Allen","Southeast Asia",4236.486,4,4
+JF-15190,"Jamie Frazer","Southeast Asia",4232.52,5,5
+BS-11800,"Bryan Spruell","Southeast Asia",4135.641,6,6
+JS-15595,"Jill Stevenson","Southeast Asia",4051.4043,7,7
+SP-20650,"Stephanie Phelps","Southeast Asia",3790.0029,8,8
+SP-20920,"Susan Pistek","Southeast Asia",3712.59,9,9
+FH-14275,"Frank Hawley","Southeast Asia",3707.352,10,10
+MC-17425,"Mark Cousins","Southeast Asia",3696.0315,11,11
+PM-18940,"Paul MacIntyre","Southeast Asia",3637.602,12,12
+JS-16030,"Joy Smith","Southeast Asia",3508.7325,13,13
+KH-16330,"Katharine Harms","Southeast Asia",3501.7368,14,14
+LA-16780,"Laura Armstrong","Southeast Asia",3427.1496,15,15
+TA-21385,"Tom Ashbrook","Southeast Asia",3386.859,16,16
+BN-11470,"Brad Norvell","Southeast Asia",3302.3369999999995,17,17
+JK-16120,"Julie Kriz","Southeast Asia",3278.5848,18,18
+KM-16720,"Kunst Miller","Southeast Asia",3273.726,19,19
+JB-16000,"Joy Bell-","Southeast Asia",3200.5962,20,20
+CS-12175,"Charles Sheldon","Southeast Asia",3181.7718,21,21
+KD-16270,"Karen Daniels","Southeast Asia",3152.2887,22,22
+AD-10180,"Alan Dominguez","Southeast Asia",3126.4002,23,23
+BS-11380,"Bill Stewart","Southeast Asia",2991.1032,24,24
+HG-15025,"Hunter Glantz","Southeast Asia",2910.0816,25,25
+HR-14770,"Hallie Redmond","Southeast Asia",2841.66,26,26
+CM-12115,"Chad McGuire","Southeast Asia",2761.2,27,27
+MM-17260,"Magdelene Morse","Southeast Asia",2747.7,28,28
+DO-13435,"Denny Ordway","Southeast Asia",2672.517,29,29
+SW-20245,"Scot Wooten","Southeast Asia",2645.376,30,30
+KM-16660,"Khloe Miller","Southeast Asia",2605.3023000000003,31,31
+BG-11740,"Bruce Geld","Southeast Asia",2555.64,32,32
+EP-13915,"Emily Phan","Southeast Asia",2539.8765,33,33
+SV-20935,"Susan Vittorini","Southeast Asia",2534.0175,34,34
+CR-12580,"Clay Rozendal","Southeast Asia",2523.1275,35,35
+SC-20695,"Steve Chapman","Southeast Asia",2465.82,36,36
+JC-15775,"John Castell","Southeast Asia",2386.125,37,37
+Dl-13600,"Dorris liebe","Southeast Asia",2363.757,38,38
+MP-18175,"Mike Pelletier","Southeast Asia",2190.951,39,39
+DV-13045,"Darrin Van Huff","Southeast Asia",2189.0898,40,40
+SG-20890,"Susan Gilcrest","Southeast Asia",2172.0768,41,41
+SW-20350,"Sean Wendt","Southeast Asia",2166.8976,42,42
+CD-11920,"Carlos Daly","Southeast Asia",2129.4954,43,43
+DH-13075,"Dave Hallsten","Southeast Asia",2096.4555,44,44
+EB-13930,"Eric Barreto","Southeast Asia",2063.7684,45,45
+EJ-13720,"Ed Jacobs","Southeast Asia",2051.1,46,46
+TS-21505,"Tony Sayre","Southeast Asia",2051.013,47,47
+JP-15460,"Jennifer Patt","Southeast Asia",1981.044,48,48
+TT-21460,"Tonja Turnell","Southeast Asia",1961.0352,49,49
+CS-11860,"Cari Schnelling","Southeast Asia",1954.44,50,50
+DW-13540,"Don Weiss","Southeast Asia",1954.17,51,51
+MD-17860,"Michael Dominguez","Southeast Asia",1922.3379,52,52
+FW-14395,"Fred Wasserman","Southeast Asia",1895.388,53,53
+TH-21550,"Tracy Hopkins","Southeast Asia",1854.9297,54,54
+MC-17635,"Matthew Clasen","Southeast Asia",1808.757,55,55
+SV-20785,"Stewart Visinsky","Southeast Asia",1803.0837,56,56
+TC-21295,"Toby Carlisle","Southeast Asia",1798.6764,57,57
+JD-15790,"John Dryer","Southeast Asia",1764.165,58,58
+VF-21715,"Vicky Freymann","Southeast Asia",1725.75,59,59
+AG-10330,"Alex Grayson","Southeast Asia",1722.2832,60,60
+ED-13885,"Emily Ducich","Southeast Asia",1719.807,61,61
+JH-16180,"Justin Hirsh","Southeast Asia",1687.2525,62,62
+MG-17680,"Maureen Gastineau","Southeast Asia",1680.606,63,63
+RP-19855,"Roy Phan","Southeast Asia",1587.0015,64,64
+EB-13870,"Emily Burns","Southeast Asia",1587.0015,64,64
+LS-16945,"Linda Southworth","Southeast Asia",1584.387,66,65
+PL-18925,"Paul Lucas","Southeast Asia",1549.1286,67,66
+JM-15265,"Janet Molinari","Southeast Asia",1538.721,68,67
+JE-15745,"Joel Eaton","Southeast Asia",1524.2058,69,68
+AH-10075,"Adam Hart","Southeast Asia",1471.1157,70,69
+KT-16465,"Kean Takahito","Southeast Asia",1462.14,71,70
+SC-20380,"Shahid Collister","Southeast Asia",1433.8395,72,71
+RP-19390,"Resi PÃ¶lking","Southeast Asia",1431.3375,73,72
+AP-10915,"Arthur Prichep","Southeast Asia",1421.541,74,73
+TS-21160,"Theresa Swint","Southeast Asia",1402.29,75,74
+PS-18970,"Paul Stevenson","Southeast Asia",1388.94,76,75
+HJ-14875,"Heather Jas","Southeast Asia",1340.3421,77,76
+CC-12370,"Christopher Conant","Southeast Asia",1289.5659,78,77
+BE-11335,"Bill Eplett","Southeast Asia",1282.8,79,78
+BP-11290,"Beth Paige","Southeast Asia",1282.23,80,79
+KB-16315,"Karl Braun","Southeast Asia",1226.19,81,80
+MO-17800,"Meg O'Connel","Southeast Asia",1215.36,82,81
+TC-21145,"Theresa Coyne","Southeast Asia",1189.2825,83,82
+RS-19765,"Roland Schwarz","Southeast Asia",1181.0325,84,83
+JL-15175,"James Lanier","Southeast Asia",1148.7825,85,84
+ML-17395,"Marina Lichtenstein","Southeast Asia",1091.2806,86,85
+PC-18745,"Pamela Coakley","Southeast Asia",1070.685,87,86
+CB-12025,"Cassandra Brandow","Southeast Asia",1053.8676,88,87
+JD-16015,"Joy Daniels","Southeast Asia",1046.25,89,88
+KH-16510,"Keith Herrera","Southeast Asia",1046.25,89,88
+IM-15070,"Irene Maddox","Southeast Asia",1043.9304,91,89
+AB-10060,"Adam Bellavance","Southeast Asia",1037.7096,92,90
+PC-19000,"Pauline Chand","Southeast Asia",1031.4,93,91
+PS-18760,"Pamela Stobb","Southeast Asia",1029.2589,94,92
+TG-21640,"Trudy Glocke","Southeast Asia",1014.72,95,93
+MP-17965,"Michael Paige","Southeast Asia",1002.9105,96,94
+EB-13840,"Ellis Ballard","Southeast Asia",893.5614,97,95
+BD-11500,"Bradley Drucker","Southeast Asia",883.95,98,96
+EH-14125,"Eugene Hildebrand","Southeast Asia",881.1,99,97
+EB-13750,"Edward Becker","Southeast Asia",875.22,100,98
+AA-10645,"Anna Andreadi","Southeast Asia",783.99,101,99
+TP-21130,"Theone Pippenger","Southeast Asia",780.6912,102,100
+LP-17095,"Liz Preis","Southeast Asia",766.5246,103,101
+MV-17485,"Mark Van Huff","Southeast Asia",743.13,104,102
+MF-18250,"Monica Federle","Southeast Asia",714.15,105,103
+MH-17290,"Marc Harrigan","Southeast Asia",688.95,106,104
+MH-17785,"Maya Herman","Southeast Asia",677.778,107,105
+JE-16165,"Justin Ellison","Southeast Asia",677.6352,108,106
+RB-19435,"Richard Bierner","Southeast Asia",646.4988,109,107
+AC-10660,"Anna Chung","Southeast Asia",528.009,110,108
+MS-17365,"Maribeth Schnelling","Southeast Asia",501.9,111,109
+BM-11140,"Becky Martin","Southeast Asia",473.847,112,110
+TM-21490,"Tony Molinari","Southeast Asia",470.112,113,111
+BD-11560,"Brendan Dodson","Southeast Asia",393.5727,114,112
+KF-16285,"Karen Ferguson",West,6798.736,1,1
+JW-15220,"Jane Waco",West,5969.488,2,2
+DP-13390,"Dennis Pardue",West,4535.976,3,3
+MJ-17740,"Max Jones",West,4476.8,4,4
+JK-15640,"Jim Kriz",West,4083,5,5
+TW-21025,"Tamara Willingham",West,3917.32,6,6
+YS-21880,"Yana Sorensen",West,3793.548,7,7
+NP-18700,"Nora Preis",West,3610.848,8,8
+MS-17365,"Maribeth Schnelling",West,3406.664,9,9
+EB-13840,"Ellis Ballard",West,3393.68,10,10
+PS-19045,"Penelope Sewall",West,3359.952,11,11
+GH-14425,"Gary Hwang",West,3266.376,12,12
+FH-14365,"Fred Hopkins",West,3149.93,13,13
+ME-17320,"Maria Etezadi",West,3023.928,14,14
+SB-20185,"Sarah Brown",West,2973.32,15,15
+SC-20230,"Scot Coram",West,2887.056,16,16
+RM-19675,"Robert Marley",West,2879.952,17,17
+IM-15055,"Ionia McGrath",West,2799.96,18,18
+SF-20200,"Sarah Foster",West,2665.62,19,19
+GK-14620,"Grace Kelly",West,2575.944,20,20
+CL-12565,"Clay Ludtke",West,2548.56,21,21
+RW-19540,"Rick Wilson",West,2518.29,22,22
+TT-21070,"Ted Trevino",West,2404.704,23,23
+HR-14830,"Harold Ryan",West,2399.96,24,24
+LC-16930,"Linda Cazamias",West,2396.4,25,25
+ES-14020,"Erica Smith",West,2357.488,26,26
+PP-18955,"Paul Prost",West,2348.82,27,27
+AB-10060,"Adam Bellavance",West,2036.86,28,28
+CM-12385,"Christopher Martinez",West,2022.272,29,29
+RA-19915,"Russell Applegate",West,1983.968,30,30
+AC-10450,"Amy Cox",West,1962.296,31,31
+MW-18235,"Mitch Willingham",West,1919.976,32,32
+JG-15115,"Jack Garza",West,1799.97,33,33
+WB-21850,"William Brown",West,1788.056,34,34
+RS-19765,"Roland Schwarz",West,1771.57,35,35
+LW-16990,"Lindsay Williams",West,1685.88,36,36
+AI-10855,"Arianne Irving",West,1679.96,37,37
+CR-12580,"Clay Rozendal",West,1673.184,38,38
+NM-18520,"Neoma Murray",West,1649.95,39,39
+AR-10825,"Anthony Rawles",West,1626.192,40,40
+JS-15880,"John Stevenson",West,1618.37,41,41
+DJ-13510,"Don Jones",West,1603.136,42,42
+SC-20260,"Scott Cohen",West,1552.831,43,43
+EM-14140,"Eugene Moren",West,1499.95,44,44
+MG-17680,"Maureen Gastineau",West,1497.666,45,45
+JD-16150,"Justin Deggeller",West,1487.976,46,46
+BT-11305,"Beth Thompson",West,1487.04,47,47
+PK-19075,"Pete Kriz",West,1478.272,48,48
+JL-15505,"Jeremy Lonsdale",West,1473.1,49,49
+JF-15415,"Jennifer Ferguson",West,1471.96,50,50
+PJ-19015,"Pauline Johnson",West,1399.93,51,51
+EM-13810,"Eleni McCrary",West,1348.704,52,52
+BD-11605,"Brian Dahlen",West,1325.85,53,53
+GM-14695,"Greg Maxwell",West,1322.352,54,54
+SG-20080,"Sandra Glassco",West,1295.84,55,55
+TN-21040,"Tanja Norvell",West,1272.63,56,56
+MH-18025,"Michelle Huthwaite",West,1266.4679999999998,57,57
+TS-21610,"Troy Staebel",West,1212.96,58,58
+YC-21895,"Yoseph Carroll",West,1199.976,59,59
+EK-13795,"Eileen Kiefer",West,1198.33,60,60
+BB-11545,"Brenda Bowman",West,1159.056,61,61
+LC-16885,"Lena Creighton",West,1113.504,62,62
+PF-19225,"Phillip Flathmann",West,1101.48,63,63
+VD-21670,"Valerie Dominguez",West,1089.75,64,64
+TG-21310,"Toby Gnade",West,1016.792,65,65
+CS-11845,"Cari Sayre",West,963.136,66,66
+DB-13615,"Doug Bickford",West,959.984,67,67
+RP-19390,"Resi PÃ¶lking",West,946.764,68,68
+KT-16465,"Kean Takahito",West,933.536,69,69
+AB-10600,"Ann Blume",West,899.136,70,70
+DL-13495,"Dionis Lloyd",West,837.6,71,71
+SS-20410,"Shahid Shariari",West,772.47,72,72
+NC-18625,"Noah Childs",West,727.45,73,73
+KH-16690,"Kristen Hastings",West,725.84,74,74
+JP-15520,"Jeremy Pistek",West,703.968,75,75
+LB-16795,"Laurel Beltran",West,703.71,76,76
+NL-18310,"Nancy Lomonaco",West,590.352,77,77
+VW-21775,"Victoria Wilson",West,559.62,78,78
+TC-21295,"Toby Carlisle",West,447.944,79,79

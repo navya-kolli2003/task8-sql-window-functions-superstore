@@ -1,0 +1,11 @@
+INSIGHTS
+
+
+1. Central region is the strongest revenue contributor
+Among all regions, the Central region generates the highest total sales (624,688.93), followed by South and Oceania. This indicates that Central is the core revenue-driving market, and business strategies such as premium campaigns and customer retention programs should be prioritized in this region.
+
+2. Smartphone products dominate overall sales performance
+The top three products by total sales are Motorola Smart Phone, Full Size, Apple Smart Phone, Full Size, and Cisco Smart Phone, Full Size. This shows that smartphones are the major revenue drivers, and focusing on their availability, pricing, and promotions can significantly impact total sales.
+
+3. Revenue is concentrated among a few customers and products
+Window function–based ranking reveals that a small set of customers and products contribute disproportionately to total sales. Combined with the Top-3 product and regional analysis, this suggests the business should focus on high-value customers and high-performing products to maximize growth.
